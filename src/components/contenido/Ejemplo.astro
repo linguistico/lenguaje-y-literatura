@@ -1,0 +1,17 @@
+---
+interface Props {
+  titulo?: string;
+}
+const { titulo } = Astro.props;
+---
+
+<figure class="my-6 rounded-2xl border border-arena-300 bg-arena-50 p-4 dark:border-arena-800 dark:bg-ink-800">
+  {titulo && (
+    <figcaption class="mb-2 font-serif text-sm font-bold tracking-wide text-arena-900 uppercase dark:text-arena-200">
+      {titulo}
+    </figcaption>
+  )}
+  <div class="text-ink-700 dark:text-ink-100">
+    <slot />
+  </div>
+</figure>

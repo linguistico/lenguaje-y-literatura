@@ -70,19 +70,20 @@ function TarjetaActividad({
   const [borrador, setBorrador] = useState<string>('');
 
   const esOrden = actividad.tipo === 'ordenar';
+  const esProduccion = actividad.tipo === 'redaccion' || actividad.tipo === 'practica-oral';
   useEffect(() => {
     if (esOrden && actividad.opciones) setOrden(mezclar(actividad.opciones));
   }, [esOrden, actividad.opciones]);
 
   useEffect(() => {
-    if (actividad.tipo === 'redaccion') {
+    if (esProduccion) {
       try {
         setBorrador(localStorage.getItem(`letralab:borrador:${temaId}:${actividad.id}`) ?? '');
       } catch {
         /* sin almacenamiento */
       }
     }
-  }, [actividad.id, actividad.tipo, temaId]);
+  }, [actividad.id, esProduccion, temaId]);
 
   const correcta = actividad.correcta;
 
@@ -179,10 +180,12 @@ function TarjetaActividad({
         </div>
       ) : null}
 
-      {actividad.tipo === 'redaccion' ? (
+      {esProduccion ? (
         <div className="mt-3">
           <label className="text-sm text-ink-500 dark:text-ink-300" htmlFor={`ta-${actividad.id}`}>
-            Tu borrador (queda en este dispositivo)
+            {actividad.tipo === 'practica-oral'
+              ? 'Tu guion o ideas (queda en este dispositivo)'
+              : 'Tu borrador (queda en este dispositivo)'}
           </label>
           <textarea
             id={`ta-${actividad.id}`}
@@ -195,7 +198,7 @@ function TarjetaActividad({
       ) : null}
 
       <div className="mt-4 flex flex-wrap gap-3">
-        {actividad.tipo === 'redaccion' ? (
+        {esProduccion ? (
           <>
             <button
               type="button"

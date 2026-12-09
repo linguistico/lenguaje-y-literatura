@@ -1,0 +1,21 @@
+---
+interface Props {
+  titulo: string;
+  tono?: 'jade' | 'coral' | 'arena';
+}
+const { titulo, tono = 'jade' } = Astro.props;
+const estilos: Record<string, string> = {
+  jade: 'border-jade-200 bg-jade-50 dark:border-jade-800 dark:bg-jade-900/25 text-jade-800 dark:text-jade-200',
+  coral:
+    'border-coral-200 bg-coral-50 dark:border-coral-800 dark:bg-coral-900/25 text-coral-800 dark:text-coral-200',
+  arena:
+    'border-arena-300 bg-arena-50 dark:border-arena-800 dark:bg-ink-800 text-arena-900 dark:text-arena-200',
+};
+---
+
+<div class={`rounded-2xl border p-4 ${estilos[tono]}`}>
+  <p class="font-serif text-sm font-bold tracking-wide uppercase">{titulo}</p>
+  <div class="mt-2 text-sm text-ink-700 dark:text-ink-100">
+    <slot />
+  </div>
+</div>

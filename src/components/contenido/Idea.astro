@@ -1,0 +1,19 @@
+---
+interface Props {
+  titulo?: string;
+}
+const { titulo = 'Idea clave' } = Astro.props;
+---
+
+<aside
+  class="my-6 rounded-2xl border-l-4 border-jade-500 bg-jade-50 p-4 dark:bg-jade-900/25"
+  role="note"
+>
+  <p class="flex items-center gap-2 font-serif text-sm font-bold tracking-wide text-jade-800 uppercase dark:text-jade-200">
+    <span aria-hidden="true">💡</span>
+    {titulo}
+  </p>
+  <div class="mt-2 text-ink-700 dark:text-ink-100">
+    <slot />
+  </div>
+</aside>

@@ -1,0 +1,19 @@
+---
+interface Props {
+  titulo?: string;
+}
+const { titulo = 'Ojo con este error' } = Astro.props;
+---
+
+<aside
+  class="my-6 rounded-2xl border-l-4 border-coral-500 bg-coral-50 p-4 dark:bg-coral-900/25"
+  role="note"
+>
+  <p class="flex items-center gap-2 font-serif text-sm font-bold tracking-wide text-coral-800 uppercase dark:text-coral-200">
+    <span aria-hidden="true">⚠️</span>
+    {titulo}
+  </p>
+  <div class="mt-2 text-ink-700 dark:text-ink-100">
+    <slot />
+  </div>
+</aside>

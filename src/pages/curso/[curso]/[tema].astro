@@ -3,7 +3,26 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Actividades from '@/components/Actividades.tsx';
 import LectorVoz from '@/components/LectorVoz.tsx';
+import Idea from '@/components/contenido/Idea.astro';
+import Ojo from '@/components/contenido/Ojo.astro';
+import Ejemplo from '@/components/contenido/Ejemplo.astro';
+import Pasos from '@/components/contenido/Pasos.astro';
+import Paso from '@/components/contenido/Paso.astro';
+import DosColumnas from '@/components/contenido/DosColumnas.astro';
+import Columna from '@/components/contenido/Columna.astro';
+import Revela from '@/components/contenido/Revela.astro';
 import { getEje } from '@/lib/content';
+
+const componentes = {
+  Idea,
+  Ojo,
+  Ejemplo,
+  Pasos,
+  Paso,
+  DosColumnas,
+  Columna,
+  Revela,
+};
 
 export async function getStaticPaths() {
   const temas = await getCollection('temas', ({ data }) => data.publicado);
@@ -86,7 +105,7 @@ const autoevaluacion = data.actividades.filter((a) => a.bloque === 'autoevaluaci
         Explicación y ejemplos
       </h2>
       <div class="mt-3 space-y-4 text-ink-700 dark:text-ink-200">
-        <Content />
+        <Content components={componentes} />
       </div>
     </section>
 
