@@ -40,8 +40,12 @@ institucional.
 
 ## Pendientes y deuda técnica
 
-- **Contenido:** escribir los temas restantes de cada curso (los datos ya están en las fichas).
-  Todo contenido nuevo nace como `ia-pendiente` hasta la revisión del docente.
+- **Contenido:** **9.º EGB completo (68/68 temas)**. Faltan los temas de 10.º EGB, 1.º, 2.º y 3.º BGU
+  (sus fichas ya están listas en el mapa). Todo contenido nuevo nace como `ia-pendiente` hasta la
+  revisión del docente.
+- **Obras por verificar (9.º):** «El espejo de Matsuyama», «El Club Limonada», «El Hombre de Plata»,
+  «Date la buena vida» y «Cantos tradicionales» tienen ficha de lectura pendiente de completar
+  (autoría/edición).
 - **Temas por aclarar:** ver `docs/fase-0/ARTEFACTOS-FASE-0.md` (sección de dudas).
 - **Obras y derechos:** confirmar títulos y ediciones antes de publicar lecturas.
 - **Literatura Universal en 3.º BGU:** incluida por decisión del docente (no está en el PCA).
