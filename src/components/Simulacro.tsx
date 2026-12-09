@@ -79,7 +79,7 @@ export default function Simulacro({ preguntas, ejes }: Props) {
               onChange={(e) => setCantidad(Number(e.target.value))}
               className="mt-1 w-full rounded-lg border border-ink-200 bg-white px-3 py-2 dark:border-ink-700 dark:bg-ink-900"
             >
-              {[5, 10, 15, 20].map((n) => (
+              {[5, 10, 20, 40, 100].map((n) => (
                 <option key={n} value={n}>
                   {n} preguntas
                 </option>

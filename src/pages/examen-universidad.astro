@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Simulacro from '@/components/Simulacro.tsx';
+
+const areas: Record<string, string> = {
+  diptongo: 'Diptongo, triptongo e hiato',
+  lexico: 'Homófonas, homógrafas y polisémicas',
+  letras: 'Uso de las letras',
+  puntuacion: 'Signos de puntuación',
+  comprension: 'Comprensión lectora',
+  discurso: 'Registro, intención y cohesión',
+  tipos: 'Tipos de texto',
+  comunicacion: 'Comunicación y lengua',
+  literatura: 'Literatura y movimientos',
+  oratoria: 'Oratoria y debate',
+};
+
+const banco = await getCollection('examen');
+
+const preguntas = banco.map((p) => ({
+  id: p.id,
+  eje: p.data.area,
+  dificultad: 2,
+  tipo: 'opcion-multiple',
+  enunciado: p.data.enunciado,
+  opciones: p.data.opciones,
+  correcta: p.data.correcta,
+  retroalimentacion: p.data.retroalimentacion,
+}));
+---
+
+<BaseLayout
+  titulo="Práctica para el examen de ingreso"
+  descripcion="Practica con preguntas tipo examen complexivo de Lengua y Literatura para el ingreso a la universidad."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      3.º BGU · Examen de ingreso
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Práctica para tu examen de ingreso a la universidad
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Banco de preguntas tipo examen de grado (complexivo) de Lengua y Literatura. Configura tu
+      simulacro, responde y recibe una explicación en cada pregunta. Puedes imprimir tu hoja para
+      practicar en papel.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <Simulacro client:load preguntas={preguntas} ejes={areas} />
+  </div>
+</BaseLayout>

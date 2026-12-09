@@ -124,6 +124,17 @@ const timeline = defineCollection({
   }),
 });
 
+const examen = defineCollection({
+  loader: file('src/content/examen-complexivo.json'),
+  schema: z.object({
+    area: z.string().min(2),
+    enunciado: z.string().min(3),
+    opciones: z.array(z.string().min(1)).min(2),
+    correcta: z.string().min(1),
+    retroalimentacion: z.string().min(3),
+  }),
+});
+
 export const collections = {
   temas,
   dictados,
@@ -132,4 +143,5 @@ export const collections = {
   rubricas,
   lecturas,
   timeline,
+  examen,
 };

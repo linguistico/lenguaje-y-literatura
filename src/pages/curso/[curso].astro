@@ -70,6 +70,30 @@ const ejesDistintos = new Set(items.map((item) => item.eje)).size;
     </dl>
   </header>
 
+  {curso.id === '3-bgu' && (
+    <section class="mt-8">
+      <a
+        href="/examen-universidad"
+        class="flex items-center gap-4 rounded-2xl border border-jade-200 bg-jade-50 p-5 transition hover:-translate-y-0.5 hover:shadow-md dark:border-jade-800 dark:bg-ink-800"
+      >
+        <span aria-hidden="true" class="text-3xl">
+          🎓
+        </span>
+        <span class="flex-1">
+          <span class="block font-serif text-lg font-semibold text-jade-800 dark:text-jade-300">
+            Práctica para el examen de ingreso a la universidad
+          </span>
+          <span class="mt-1 block text-sm text-ink-600 dark:text-ink-300">
+            Banco de 100 preguntas tipo examen complexivo de Lengua y Literatura.
+          </span>
+        </span>
+        <span aria-hidden="true" class="text-jade-600 dark:text-jade-300">
+          →
+        </span>
+      </a>
+    </section>
+  )}
+
   <section class="mt-8">
     <MapaTemas client:load fichas={items} />
   </section>

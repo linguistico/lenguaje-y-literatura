@@ -1,0 +1,1067 @@
+{
+  "cx-01": {
+    "area": "diptongo",
+    "enunciado": "¿En cuál de las siguientes palabras hay un diptongo?",
+    "opciones": ["poesía", "cielo", "aéreo", "país"],
+    "correcta": "cielo",
+    "retroalimentacion": "En «cielo» las vocales ie van en la misma sílaba: hay diptongo. En las otras hay hiato."
+  },
+  "cx-02": {
+    "area": "diptongo",
+    "enunciado": "¿En qué palabra se forma un triptongo?",
+    "opciones": ["limpiéis", "poesía", "aéreo", "caída"],
+    "correcta": "limpiéis",
+    "retroalimentacion": "«Limpiéis» tiene tres vocales en una sílaba (iéi): es un triptongo."
+  },
+  "cx-03": {
+    "area": "diptongo",
+    "enunciado": "¿En cuál de las siguientes palabras hay un hiato?",
+    "opciones": ["tierra", "aire", "país", "cielo"],
+    "correcta": "país",
+    "retroalimentacion": "En «país» se separan pa-ís: hay hiato. Las otras llevan diptongo."
+  },
+  "cx-04": {
+    "area": "diptongo",
+    "enunciado": "Señale la opción donde todas las palabras contienen diptongo.",
+    "opciones": [
+      "tierra, causa, cielo",
+      "aéreo, poesía, país",
+      "héroe, aéreo, raíz",
+      "aéreo, país, poesía"
+    ],
+    "correcta": "tierra, causa, cielo",
+    "retroalimentacion": "tierra (ie), causa (au) y cielo (ie) tienen diptongo; las otras opciones tienen hiatos."
+  },
+  "cx-05": {
+    "area": "lexico",
+    "enunciado": "Indique el par de palabras homófonas.",
+    "opciones": ["vino – vino", "hola – ola", "banco – banco", "gato – gasta"],
+    "correcta": "hola – ola",
+    "retroalimentacion": "«Hola» y «ola» suenan igual pero se escriben distinto: son homófonas."
+  },
+  "cx-06": {
+    "area": "lexico",
+    "enunciado": "«El banco estaba cerrado» / «Se sentó en el banco del parque». Este ejemplo muestra el uso de una palabra:",
+    "opciones": ["Homógrafa", "Polisémica", "Sinónima", "Homófona"],
+    "correcta": "Polisémica",
+    "retroalimentacion": "Una misma palabra con varios significados relacionados es polisémica."
+  },
+  "cx-07": {
+    "area": "lexico",
+    "enunciado": "«Tocó el bajo en el concierto» / «El avión volaba muy bajo». La palabra «bajo» es:",
+    "opciones": ["Homógrafa", "Polisémica", "Homófona", "Parónima"],
+    "correcta": "Polisémica",
+    "retroalimentacion": "«Bajo» tiene varios significados con el mismo origen: es polisémica."
+  },
+  "cx-08": {
+    "area": "lexico",
+    "enunciado": "¿Cuál de las siguientes parejas corresponde a homógrafas?",
+    "opciones": ["llama (animal) – llama (fuego)", "casa – caza", "tubo – tuvo", "halla – haya"],
+    "correcta": "llama (animal) – llama (fuego)",
+    "retroalimentacion": "Se escriben igual pero significan cosas distintas: son homógrafas."
+  },
+  "cx-09": {
+    "area": "letras",
+    "enunciado": "¿Cuál de las siguientes palabras está escrita correctamente?",
+    "opciones": ["hazer", "Aser", "Haser", "Hacer"],
+    "correcta": "Hacer",
+    "retroalimentacion": "«Hacer» se escribe con h y con c."
+  },
+  "cx-10": {
+    "area": "letras",
+    "enunciado": "¿Cuál de las siguientes oraciones usa correctamente la letra v?",
+    "opciones": [
+      "Me voy a ber con mis amigos.",
+      "Me voy a ver con mis amigos.",
+      "Me voy a berr con mis amigos.",
+      "Me voy a verr con mis amigos."
+    ],
+    "correcta": "Me voy a ver con mis amigos.",
+    "retroalimentacion": "El verbo «ver» se escribe con v."
+  },
+  "cx-11": {
+    "area": "letras",
+    "enunciado": "¿En qué palabra se utiliza correctamente la g?",
+    "opciones": ["Jeneral", "Gente", "Jesto", "Jenial"],
+    "correcta": "Gente",
+    "retroalimentacion": "«Gente» se escribe con g; «general» y «genial» también."
+  },
+  "cx-12": {
+    "area": "letras",
+    "enunciado": "Selecciona la oración escrita correctamente.",
+    "opciones": [
+      "Me gusta el color rojiso.",
+      "Compré una caja de chocolates.",
+      "La girafa es un mamífero.",
+      "Esa cazerola está sucia."
+    ],
+    "correcta": "Compré una caja de chocolates.",
+    "retroalimentacion": "«Rojizo», «jirafa» y «cacerola» se escriben con j/z correctamente en esa opción."
+  },
+  "cx-13": {
+    "area": "puntuacion",
+    "enunciado": "¿Qué signo de puntuación se usa para separar elementos en una enumeración?",
+    "opciones": ["Punto", "Coma", "Dos puntos", "Punto y coma"],
+    "correcta": "Coma",
+    "retroalimentacion": "La coma separa los elementos de una enumeración."
+  },
+  "cx-14": {
+    "area": "puntuacion",
+    "enunciado": "El signo punto y coma (;) se utiliza principalmente para:",
+    "opciones": [
+      "Indicar una pausa breve",
+      "Indicar el final de un texto",
+      "Introducir una enumeración",
+      "Separar oraciones independientes relacionadas"
+    ],
+    "correcta": "Separar oraciones independientes relacionadas",
+    "retroalimentacion": "El punto y coma une oraciones cercanas con una pausa mayor que la coma."
+  },
+  "cx-15": {
+    "area": "puntuacion",
+    "enunciado": "¿Qué signo se utiliza para introducir una cita textual?",
+    "opciones": ["Comillas y dos puntos", "Paréntesis", "Dos puntos", "Guion"],
+    "correcta": "Comillas y dos puntos",
+    "retroalimentacion": "Los dos puntos anuncian la cita y las comillas la enmarcan."
+  },
+  "cx-16": {
+    "area": "puntuacion",
+    "enunciado": "¿En qué opción el uso de los signos de exclamación es correcto?",
+    "opciones": ["¡Que sorpresa!", "¡Qué sorpresa!", "¡Que sorpresa?", "Qué sorpresa!"],
+    "correcta": "¡Qué sorpresa!",
+    "retroalimentacion": "Se abren y cierran (¡!), y «qué» lleva tilde exclamativa."
+  },
+  "cx-17": {
+    "area": "puntuacion",
+    "enunciado": "Señale la oración con signos de interrogación bien colocados.",
+    "opciones": ["¿Dónde estás?", "!Dónde estás?", "¡Dónde estás?", "¡Dónde estas!"],
+    "correcta": "¿Dónde estás?",
+    "retroalimentacion": "La interrogación se abre y cierra con ¿?, y «dónde» lleva tilde."
+  },
+  "cx-18": {
+    "area": "puntuacion",
+    "enunciado": "¿En qué caso se usa correctamente la coma?",
+    "opciones": [
+      "Juan, Pedro y María salieron.",
+      "Juan Pedro, y María salieron.",
+      "Juan Pedro y, María salieron.",
+      "Juan Pedro y María, salieron."
+    ],
+    "correcta": "Juan, Pedro y María salieron.",
+    "retroalimentacion": "La coma separa los elementos de la enumeración; antes de «y» no se pone."
+  },
+  "cx-19": {
+    "area": "puntuacion",
+    "enunciado": "¿Cuál de las siguientes oraciones utiliza correctamente los dos puntos?",
+    "opciones": [
+      "Me gustan los colores: azul, verde y rojo.",
+      "Me gustan: los colores azul, verde y rojo.",
+      "Me gustan los colores azul, verde y: rojo.",
+      "Me gustan los colores azul: verde y rojo."
+    ],
+    "correcta": "Me gustan los colores: azul, verde y rojo.",
+    "retroalimentacion": "Los dos puntos anuncian la enumeración tras el anuncio."
+  },
+  "cx-20": {
+    "area": "diptongo",
+    "enunciado": "Identifica la palabra que presenta un triptongo.",
+    "opciones": ["buey", "aéreo", "poesía", "río"],
+    "correcta": "buey",
+    "retroalimentacion": "«Buey» reúne tres vocales en una sílaba (uei): triptongo."
+  },
+  "cx-21": {
+    "area": "diptongo",
+    "enunciado": "En la palabra «héroe» el fenómeno vocálico que se presenta es:",
+    "opciones": ["Diptongo", "Hiato", "Triptongo", "Ninguno"],
+    "correcta": "Hiato",
+    "retroalimentacion": "«Héroe» se separa hé-ro-e: hay hiato."
+  },
+  "cx-22": {
+    "area": "lexico",
+    "enunciado": "Elige la oración en la que hay un par de palabras homófonas.",
+    "opciones": [
+      "El vino que bebió era delicioso.",
+      "Tubo un accidente con el tubo del agua.",
+      "El ciento y la siento parecen iguales al escucharlas.",
+      "La llama se apagó con el viento."
+    ],
+    "correcta": "El ciento y la siento parecen iguales al escucharlas.",
+    "retroalimentacion": "«Ciento» y «siento» suenan igual pero se escriben distinto: homófonas."
+  },
+  "cx-23": {
+    "area": "lexico",
+    "enunciado": "En la oración «El cura celebró la misa y la herida cura lentamente», la palabra «cura» es:",
+    "opciones": ["Homófona", "Homógrafa", "Parónima", "Polisémica"],
+    "correcta": "Homógrafa",
+    "retroalimentacion": "Se escribe igual pero tiene significados distintos: homógrafa."
+  },
+  "cx-24": {
+    "area": "letras",
+    "enunciado": "Selecciona la palabra correctamente escrita según las reglas ortográficas.",
+    "opciones": ["Dirijir", "Corregir", "Protejer", "Recojer"],
+    "correcta": "Corregir",
+    "retroalimentacion": "«Corregir» se escribe con g (terminación -gir)."
+  },
+  "cx-25": {
+    "area": "letras",
+    "enunciado": "Elige la opción en la que todas las palabras están bien escritas.",
+    "opciones": [
+      "General, gigante, germen",
+      "Jeneral, jigante, yermen",
+      "Jeneral, gigante, germen",
+      "General, jigante, germen"
+    ],
+    "correcta": "General, gigante, germen",
+    "retroalimentacion": "Las tres se escriben con g."
+  },
+  "cx-26": {
+    "area": "puntuacion",
+    "enunciado": "Selecciona la oración que usa correctamente el punto y coma (;).",
+    "opciones": [
+      "Vine temprano; pero no encontré a nadie.",
+      "Vine temprano: pero no encontré a nadie.",
+      "Vine temprano. Pero no encontré a nadie.",
+      "Vine temprano, pero; no encontré a nadie."
+    ],
+    "correcta": "Vine temprano; pero no encontré a nadie.",
+    "retroalimentacion": "El punto y coma separa dos ideas relacionadas."
+  },
+  "cx-27": {
+    "area": "puntuacion",
+    "enunciado": "En «¡Qué alegría verte otra vez!», ¿qué función cumplen los signos de puntuación?",
+    "opciones": [
+      "Indican una pausa breve.",
+      "Expresan emoción e intensidad.",
+      "Separan ideas opuestas.",
+      "Introducen una enumeración."
+    ],
+    "correcta": "Expresan emoción e intensidad.",
+    "retroalimentacion": "Los signos de exclamación marcan emoción."
+  },
+  "cx-28": {
+    "area": "letras",
+    "enunciado": "Selecciona el enunciado donde se observa un error ortográfico en el uso de letras.",
+    "opciones": [
+      "El general dio órdenes claras.",
+      "El jefe corrige los informes.",
+      "El muchacho cojió la pelota.",
+      "Ella dirige la orquesta."
+    ],
+    "correcta": "El muchacho cojió la pelota.",
+    "retroalimentacion": "Lo correcto es «cogió», con g."
+  },
+  "cx-29": {
+    "area": "comprension",
+    "enunciado": "«El silencio no siempre significa ausencia de palabras; a veces es la forma más profunda de decir lo que no puede expresarse con la voz.» El sentido del texto se relaciona con:",
+    "opciones": [
+      "La inutilidad del lenguaje verbal.",
+      "El valor comunicativo del silencio.",
+      "La incapacidad humana para expresarse.",
+      "El miedo a hablar en público."
+    ],
+    "correcta": "El valor comunicativo del silencio.",
+    "retroalimentacion": "El texto destaca que el silencio también comunica."
+  },
+  "cx-30": {
+    "area": "comprension",
+    "enunciado": "«Quien solo busca tener la razón, deja de escuchar. Y quien deja de escuchar, deja también de aprender.» El mensaje enfatiza la importancia de:",
+    "opciones": [
+      "Imponer las ideas propias.",
+      "Mantener una actitud de diálogo y apertura.",
+      "Evitar las discusiones.",
+      "Hablar más que los demás."
+    ],
+    "correcta": "Mantener una actitud de diálogo y apertura.",
+    "retroalimentacion": "El texto valora escuchar y aprender del otro."
+  },
+  "cx-31": {
+    "area": "comprension",
+    "enunciado": "«No es el tiempo el que cura las heridas, sino lo que haces con el tiempo mientras intentas sanar.» El texto plantea que la recuperación depende de:",
+    "opciones": [
+      "Dejar pasar los días sin pensar.",
+      "La acción y la reflexión personal durante el proceso.",
+      "Olvidar completamente el pasado.",
+      "El apoyo exclusivo de otras personas."
+    ],
+    "correcta": "La acción y la reflexión personal durante el proceso.",
+    "retroalimentacion": "Según el texto, importa lo que hacemos con el tiempo."
+  },
+  "cx-32": {
+    "area": "comprension",
+    "enunciado": "«El verdadero viaje del descubrimiento no consiste en buscar nuevos paisajes, sino en tener nuevos ojos.» (Marcel Proust). ¿Qué se necesita para un verdadero viaje de descubrimiento?",
+    "opciones": [
+      "Recorrer muchos países.",
+      "Observar el mundo con una nueva perspectiva.",
+      "Conocer culturas y tradiciones.",
+      "Buscar la felicidad en lugares diferentes."
+    ],
+    "correcta": "Observar el mundo con una nueva perspectiva.",
+    "retroalimentacion": "«Tener nuevos ojos» significa cambiar la mirada."
+  },
+  "cx-33": {
+    "area": "comprension",
+    "enunciado": "«El lenguaje no solo comunica pensamientos, también construye realidades.» ¿Qué función del lenguaje resalta el texto?",
+    "opciones": [
+      "La función apelativa.",
+      "La función poética.",
+      "La función constructiva y social.",
+      "La función referencial."
+    ],
+    "correcta": "La función constructiva y social.",
+    "retroalimentacion": "El texto subraya que el lenguaje construye realidad."
+  },
+  "cx-34": {
+    "area": "comprension",
+    "enunciado": "«La lectura no cambia el mundo por sí sola, pero cambia a las personas que pueden cambiar el mundo.» ¿Qué idea principal transmite el autor?",
+    "opciones": [
+      "La lectura es una herramienta de cambio indirecto.",
+      "La lectura transforma de inmediato a la sociedad.",
+      "Solo los libros antiguos pueden cambiar el mundo.",
+      "Leer mucho garantiza el éxito personal."
+    ],
+    "correcta": "La lectura es una herramienta de cambio indirecto.",
+    "retroalimentacion": "La lectura transforma a las personas, que a su vez transforman el mundo."
+  },
+  "cx-35": {
+    "area": "comprension",
+    "enunciado": "«En la era digital, leer no solo implica comprender palabras, sino también interpretar imágenes, sonidos y símbolos.» ¿Qué plantea el texto sobre la lectura actual?",
+    "opciones": [
+      "Que solo los textos escritos tienen valor.",
+      "Que la lectura es un proceso exclusivamente visual.",
+      "Que hoy la lectura requiere múltiples formas de interpretación.",
+      "Que la lectura digital ha reemplazado a la tradicional."
+    ],
+    "correcta": "Que hoy la lectura requiere múltiples formas de interpretación.",
+    "retroalimentacion": "Hoy se leen palabras, imágenes, sonidos y símbolos."
+  },
+  "cx-36": {
+    "area": "comprension",
+    "enunciado": "«Cuando el hombre aprendió a escribir, comenzó a luchar contra el olvido.» ¿Qué simboliza la escritura según el texto?",
+    "opciones": [
+      "Un simple medio de comunicación.",
+      "Una forma de resistencia frente al paso del tiempo.",
+      "Un acto artístico sin propósito.",
+      "Un reflejo de la tecnología moderna."
+    ],
+    "correcta": "Una forma de resistencia frente al paso del tiempo.",
+    "retroalimentacion": "La escritura lucha contra el olvido y el tiempo."
+  },
+  "cx-37": {
+    "area": "comprension",
+    "enunciado": "«Muchos leen para escapar de la realidad, pero terminan encontrándose a sí mismos entre las páginas.» ¿Qué paradoja se observa?",
+    "opciones": [
+      "Leer puede ser aburrido y entretenido al mismo tiempo.",
+      "Quien huye de la realidad con la lectura acaba comprendiéndose mejor.",
+      "Los libros no tienen poder sobre las emociones humanas.",
+      "La lectura genera confusión personal."
+    ],
+    "correcta": "Quien huye de la realidad con la lectura acaba comprendiéndose mejor.",
+    "retroalimentacion": "La paradoja: escapas y a la vez te encuentras."
+  },
+  "cx-38": {
+    "area": "tipos",
+    "enunciado": "«Las redes sociales pueden ampliar el conocimiento o distorsionarlo; todo depende del uso que el individuo haga de ellas.» ¿Qué tipo de texto es?",
+    "opciones": ["Narrativo.", "Descriptivo.", "Argumentativo.", "Expositivo."],
+    "correcta": "Argumentativo.",
+    "retroalimentacion": "Presenta una postura y la sostiene: es argumentativo."
+  },
+  "cx-39": {
+    "area": "literatura",
+    "enunciado": "«Cansado del ruido del mundo, el poeta decidió mudarse al silencio. Allí descubrió que incluso el silencio tiene su propio sonido.» ¿Qué figura literaria se evidencia en la última oración?",
+    "opciones": ["Hipérbole.", "Metáfora.", "Paradoja.", "Comparación."],
+    "correcta": "Paradoja.",
+    "retroalimentacion": "«El silencio tiene su sonido» es una idea contradictoria: paradoja."
+  },
+  "cx-40": {
+    "area": "discurso",
+    "enunciado": "¿En cuál de las siguientes opciones el registro lingüístico es FORMAL?",
+    "opciones": [
+      "Oye, ¿me pasas ese cuaderno un ratito?",
+      "Estimado profesor, adjunto el informe solicitado.",
+      "¡Qué chévere estuvo la clase de hoy!",
+      "Voy volando, ya mismo llego."
+    ],
+    "correcta": "Estimado profesor, adjunto el informe solicitado.",
+    "retroalimentacion": "Usa un tratamiento respetuoso y lenguaje cuidado: registro formal."
+  },
+  "cx-41": {
+    "area": "discurso",
+    "enunciado": "En «Es urgente que participemos todos para resolver el problema», la intención comunicativa del emisor es:",
+    "opciones": ["Informar", "Ordenar / exhortar", "Narrar", "Divertir"],
+    "correcta": "Ordenar / exhortar",
+    "retroalimentacion": "Busca que los demás actúen: es una exhortación."
+  },
+  "cx-42": {
+    "area": "discurso",
+    "enunciado": "¿Qué opción muestra un texto adecuado para presentar un trabajo académico?",
+    "opciones": [
+      "Ahí te va el resumen de lo que entendí, no sé si esté bien.",
+      "Este trabajo analiza las principales causas del conflicto y propone posibles soluciones.",
+      "Este tema es medio complicado, pero igual te lo explico.",
+      "Aquí está, profe, lo hice rapidito."
+    ],
+    "correcta": "Este trabajo analiza las principales causas del conflicto y propone posibles soluciones.",
+    "retroalimentacion": "Usa un registro académico claro y objetivo."
+  },
+  "cx-43": {
+    "area": "discurso",
+    "enunciado": "¿Cuál de los siguientes enunciados presenta un problema de cohesión?",
+    "opciones": [
+      "Llegamos tarde; sin embargo, alcanzamos a entrar.",
+      "Fuimos al museo y luego al parque.",
+      "María estudió mucho. Porque sacó buena nota.",
+      "No solo compró comida, sino también bebidas."
+    ],
+    "correcta": "María estudió mucho. Porque sacó buena nota.",
+    "retroalimentacion": "«Porque» no puede iniciar oración: falta cohesión."
+  },
+  "cx-44": {
+    "area": "lexico",
+    "enunciado": "La palabra «banco» en «Me senté en el banco del parque» y «Trabajo en un banco» es un ejemplo de palabra:",
+    "opciones": ["Homógrafa", "Polisémica", "Homónima", "Sinónima"],
+    "correcta": "Polisémica",
+    "retroalimentacion": "Una misma palabra con varios significados: polisémica."
+  },
+  "cx-45": {
+    "area": "letras",
+    "enunciado": "¿En cuál oración se ha escrito correctamente la g y la j?",
+    "opciones": [
+      "Dirijió la reunión.",
+      "Escogió el mejor camino.",
+      "Protejió su trabajo.",
+      "Recojió las flores."
+    ],
+    "correcta": "Escogió el mejor camino.",
+    "retroalimentacion": "«Escogió» se escribe con g."
+  },
+  "cx-46": {
+    "area": "comprension",
+    "enunciado": "«No hay nada más peligroso que una idea cuando es la única que uno tiene.» (Alain). ¿Qué advierte el autor?",
+    "opciones": [
+      "Que es importante tener ideas firmes.",
+      "Que la falta de reflexión puede volver peligrosa una idea.",
+      "Que todas las ideas son peligrosas.",
+      "Que las ideas deben ser únicas."
+    ],
+    "correcta": "Que la falta de reflexión puede volver peligrosa una idea.",
+    "retroalimentacion": "Cierra la mente tener una sola idea sin cuestionarla."
+  },
+  "cx-47": {
+    "area": "tipos",
+    "enunciado": "«La palabra es poder. Con ella se convence, se inspira o se destruye.» ¿Qué tipo de texto es?",
+    "opciones": ["Expositivo", "Argumentativo", "Poético", "Narrativo"],
+    "correcta": "Argumentativo",
+    "retroalimentacion": "Defiende una idea con afirmaciones valorativas: argumentativo."
+  },
+  "cx-48": {
+    "area": "literatura",
+    "enunciado": "«Leer es conversar con la mente de otro, pero en silencio.» ¿Qué figura literaria se aprecia?",
+    "opciones": ["Hipérbole", "Metáfora", "Personificación", "Ironía"],
+    "correcta": "Metáfora",
+    "retroalimentacion": "Se identifica leer con una conversación: metáfora."
+  },
+  "cx-49": {
+    "area": "comunicacion",
+    "enunciado": "«Quien domina las palabras, domina los pensamientos.» ¿Qué relación establece el autor entre lenguaje y pensamiento?",
+    "opciones": [
+      "El lenguaje condiciona la forma de pensar.",
+      "El pensamiento no depende del lenguaje.",
+      "Las palabras son irrelevantes para el pensamiento.",
+      "Pensar es más importante que hablar."
+    ],
+    "correcta": "El lenguaje condiciona la forma de pensar.",
+    "retroalimentacion": "Sugiere que el lenguaje influye en el pensamiento."
+  },
+  "cx-50": {
+    "area": "puntuacion",
+    "enunciado": "Indique el uso adecuado de los dos puntos ( : ).",
+    "opciones": [
+      "Antes de una enumeración o una cita textual.",
+      "Entre sujeto y predicado.",
+      "Al final de una oración.",
+      "Para marcar sorpresa o emoción."
+    ],
+    "correcta": "Antes de una enumeración o una cita textual.",
+    "retroalimentacion": "Los dos puntos anuncian enumeración o cita."
+  },
+  "cx-51": {
+    "area": "tipos",
+    "enunciado": "¿Qué es la narración?",
+    "opciones": [
+      "Un texto que explica un concepto científico",
+      "Un texto que solo describe lugares",
+      "Un relato de hechos reales o ficticios contados por un narrador",
+      "Un tipo de texto que solo utiliza diálogos"
+    ],
+    "correcta": "Un relato de hechos reales o ficticios contados por un narrador",
+    "retroalimentacion": "La narración cuenta hechos mediante un narrador."
+  },
+  "cx-52": {
+    "area": "tipos",
+    "enunciado": "¿Cuál de los siguientes es un elemento de la narración?",
+    "opciones": ["La rima", "El narrador", "El eslogan", "El título publicitario"],
+    "correcta": "El narrador",
+    "retroalimentacion": "El narrador es quien cuenta la historia: elemento esencial."
+  },
+  "cx-53": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es la estructura básica de una narración?",
+    "opciones": [
+      "Introducción, tesis y conclusión",
+      "Hipótesis, desarrollo y datos",
+      "Planteamiento, tesis y argumento",
+      "Inicio, nudo y desenlace"
+    ],
+    "correcta": "Inicio, nudo y desenlace",
+    "retroalimentacion": "La narración clásica presenta inicio, nudo y desenlace."
+  },
+  "cx-54": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es la comunicación?",
+    "opciones": [
+      "El estudio de las palabras en un diccionario",
+      "El acto de hablar sin esperar respuesta",
+      "El proceso de intercambio de información entre un emisor y un receptor",
+      "Un conjunto de sonidos sin sentido"
+    ],
+    "correcta": "El proceso de intercambio de información entre un emisor y un receptor",
+    "retroalimentacion": "La comunicación implica intercambio entre emisor y receptor."
+  },
+  "cx-55": {
+    "area": "comunicacion",
+    "enunciado": "¿Cuáles son los elementos básicos del proceso de comunicación?",
+    "opciones": [
+      "Emisor, señal, contexto y trama",
+      "Receptor, público, intención y medio",
+      "Mensaje, opinión, forma y contenido",
+      "Emisor, receptor, mensaje, código, canal, contexto y retroalimentación"
+    ],
+    "correcta": "Emisor, receptor, mensaje, código, canal, contexto y retroalimentación",
+    "retroalimentacion": "Esos son los elementos clásicos de la comunicación."
+  },
+  "cx-56": {
+    "area": "comunicacion",
+    "enunciado": "¿Cuál es una barrera de la comunicación?",
+    "opciones": [
+      "La claridad del mensaje",
+      "El uso adecuado del lenguaje",
+      "El ruido",
+      "La buena pronunciación"
+    ],
+    "correcta": "El ruido",
+    "retroalimentacion": "El ruido dificulta la comunicación."
+  },
+  "cx-57": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es la lengua?",
+    "opciones": [
+      "La forma individual de hablar de cada persona",
+      "El sistema de signos compartido por una comunidad para comunicarse",
+      "Un conjunto de gestos sin reglas",
+      "El uso de palabras inventadas"
+    ],
+    "correcta": "El sistema de signos compartido por una comunidad para comunicarse",
+    "retroalimentacion": "La lengua es social y compartida."
+  },
+  "cx-58": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es el lenguaje?",
+    "opciones": [
+      "Solo el uso de palabras escritas",
+      "Un conjunto de sonidos sin significado",
+      "El código exclusivo de los lingüistas",
+      "La capacidad humana para comunicarse mediante distintos sistemas"
+    ],
+    "correcta": "La capacidad humana para comunicarse mediante distintos sistemas",
+    "retroalimentacion": "El lenguaje es la capacidad de comunicar (verbal o no verbal)."
+  },
+  "cx-59": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es el habla?",
+    "opciones": [
+      "Un sistema de reglas gramaticales rígidas",
+      "El uso individual y concreto que cada persona hace de la lengua",
+      "Una variedad de lengua compartida por un grupo",
+      "La forma escrita del lenguaje"
+    ],
+    "correcta": "El uso individual y concreto que cada persona hace de la lengua",
+    "retroalimentacion": "El habla es el uso individual de la lengua."
+  },
+  "cx-60": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es un dialecto?",
+    "opciones": [
+      "Un idioma completamente diferente",
+      "Un lenguaje inventado para un experimento",
+      "Una variedad regional o social de una lengua",
+      "La forma correcta y única de hablar un idioma"
+    ],
+    "correcta": "Una variedad regional o social de una lengua",
+    "retroalimentacion": "El dialecto es una variedad de la lengua, no un idioma distinto."
+  },
+  "cx-61": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es un tipo de descripción?",
+    "opciones": [
+      "Descripción objetiva",
+      "Descripción narrativa",
+      "Descripción comparativa",
+      "Descripción dialógica"
+    ],
+    "correcta": "Descripción objetiva",
+    "retroalimentacion": "Existen descripciones objetivas y subjetivas."
+  },
+  "cx-62": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué caracteriza al diálogo dentro de la comunicación?",
+    "opciones": [
+      "Es un texto sin intercambio verbal",
+      "Es una conversación entre dos o más personas con turnos de palabra",
+      "Es una narración hecha por un solo hablante",
+      "Es una exposición de ideas sin respuesta"
+    ],
+    "correcta": "Es una conversación entre dos o más personas con turnos de palabra",
+    "retroalimentacion": "El diálogo implica intercambio y turnos."
+  },
+  "cx-63": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es la estructura básica de la argumentación?",
+    "opciones": [
+      "Introducción — narración — conclusión",
+      "Planteamiento — personajes — conflicto",
+      "Tesis — argumentos — conclusión",
+      "Inicio — nudo — desenlace"
+    ],
+    "correcta": "Tesis — argumentos — conclusión",
+    "retroalimentacion": "Se defiende una tesis con argumentos y se cierra."
+  },
+  "cx-64": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es una característica del texto expositivo?",
+    "opciones": [
+      "Utiliza lenguaje poético",
+      "Busca convencer al lector",
+      "Presenta información clara y organizada",
+      "Narra hechos ficticios"
+    ],
+    "correcta": "Presenta información clara y organizada",
+    "retroalimentacion": "El expositivo explica con orden y objetividad."
+  },
+  "cx-65": {
+    "area": "literatura",
+    "enunciado": "¿Cuál de las siguientes es una figura literaria común?",
+    "opciones": ["Metáfora", "Concordancia", "Verboides", "Hipótesis"],
+    "correcta": "Metáfora",
+    "retroalimentacion": "La metáfora es una figura literaria."
+  },
+  "cx-66": {
+    "area": "literatura",
+    "enunciado": "¿Qué es un recurso estilístico del lenguaje?",
+    "opciones": [
+      "Una norma ortográfica obligatoria",
+      "Un tipo de texto informativo",
+      "Una forma expresiva que embellece y da fuerza al mensaje",
+      "Una corrección gramatical automática"
+    ],
+    "correcta": "Una forma expresiva que embellece y da fuerza al mensaje",
+    "retroalimentacion": "Los recursos estilísticos dan expresividad al mensaje."
+  },
+  "cx-67": {
+    "area": "literatura",
+    "enunciado": "¿Cuál de los siguientes pertenece a los géneros literarios?",
+    "opciones": [
+      "El científico, el técnico y el periodístico",
+      "El instructivo, el poético y el descriptivo",
+      "El expositivo, el narrativo y el argumentativo",
+      "El épico, el lírico y el dramático"
+    ],
+    "correcta": "El épico, el lírico y el dramático",
+    "retroalimentacion": "Épico, lírico y dramático son los grandes géneros literarios."
+  },
+  "cx-68": {
+    "area": "literatura",
+    "enunciado": "¿Cuál es la diferencia principal entre mito y leyenda?",
+    "opciones": [
+      "El mito siempre es real y la leyenda siempre es fantástica",
+      "El mito se basa en personajes históricos comprobados",
+      "El mito explica el origen del mundo o fenómenos, mientras la leyenda combina hechos reales con elementos fantásticos",
+      "La leyenda se transmite solo por escrito y el mito solo oralmente"
+    ],
+    "correcta": "El mito explica el origen del mundo o fenómenos, mientras la leyenda combina hechos reales con elementos fantásticos",
+    "retroalimentacion": "El mito explica el origen; la leyenda mezcla lo real y lo fantástico."
+  },
+  "cx-69": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es una característica del ensayo?",
+    "opciones": [
+      "Es un texto que narra hechos ficticios",
+      "Presenta ideas personales del autor con una estructura libre",
+      "Se basa únicamente en datos científicos",
+      "Utiliza exclusivamente lenguaje poético"
+    ],
+    "correcta": "Presenta ideas personales del autor con una estructura libre",
+    "retroalimentacion": "El ensayo expone ideas propias con libertad."
+  },
+  "cx-70": {
+    "area": "tipos",
+    "enunciado": "¿Qué identifica al texto argumentativo?",
+    "opciones": [
+      "La exposición de una tesis con argumentos y posibles contraargumentos",
+      "La descripción detallada de personajes",
+      "El uso de diálogos extensos",
+      "La narración de hechos cotidianos"
+    ],
+    "correcta": "La exposición de una tesis con argumentos y posibles contraargumentos",
+    "retroalimentacion": "Defiende una tesis y responde a objeciones."
+  },
+  "cx-71": {
+    "area": "tipos",
+    "enunciado": "¿Qué es una reseña crítica literaria?",
+    "opciones": [
+      "Un resumen sin opinión",
+      "Un texto narrativo sobre un autor",
+      "Un análisis valorativo de una obra, con opinión fundamentada",
+      "Una descripción simple del argumento de un libro"
+    ],
+    "correcta": "Un análisis valorativo de una obra, con opinión fundamentada",
+    "retroalimentacion": "La reseña valora la obra con razones."
+  },
+  "cx-72": {
+    "area": "tipos",
+    "enunciado": "¿Qué caracteriza a la crónica periodística?",
+    "opciones": [
+      "Se enfoca en teorías filosóficas",
+      "Es totalmente ficticia",
+      "Relata hechos reales en orden cronológico con estilo personal",
+      "Es un texto sin narrador"
+    ],
+    "correcta": "Relata hechos reales en orden cronológico con estilo personal",
+    "retroalimentacion": "La crónica narra hechos reales con mirada personal."
+  },
+  "cx-73": {
+    "area": "tipos",
+    "enunciado": "¿Qué es un artículo de opinión?",
+    "opciones": [
+      "Un reportaje sin perspectiva personal",
+      "Un texto que solo informa datos",
+      "Un documento legal y oficial",
+      "Un texto periodístico en el que el autor expresa su punto de vista"
+    ],
+    "correcta": "Un texto periodístico en el que el autor expresa su punto de vista",
+    "retroalimentacion": "En el artículo de opinión, el autor argumenta su postura."
+  },
+  "cx-74": {
+    "area": "discurso",
+    "enunciado": "¿Qué asegura la cohesión y coherencia en un texto?",
+    "opciones": [
+      "Que el texto tenga dibujos y una amplia estructura",
+      "Que sea muy extenso y tenga imágenes",
+      "Que las ideas estén bien conectadas y tengan sentido lógico",
+      "Que tenga rima y ritmo"
+    ],
+    "correcta": "Que las ideas estén bien conectadas y tengan sentido lógico",
+    "retroalimentacion": "Cohesión (enlaces) y coherencia (sentido) se logran conectando las ideas."
+  },
+  "cx-75": {
+    "area": "comunicacion",
+    "enunciado": "¿Qué es una oración compuesta?",
+    "opciones": [
+      "Una oración con solo un verbo",
+      "Una oración formada por dos o más proposiciones",
+      "Una oración sin sujeto",
+      "Una oración incompleta"
+    ],
+    "correcta": "Una oración formada por dos o más proposiciones",
+    "retroalimentacion": "La oración compuesta tiene dos o más predicados."
+  },
+  "cx-76": {
+    "area": "discurso",
+    "enunciado": "¿Para qué sirven los conectores discursivos?",
+    "opciones": [
+      "Para decorar el texto con palabras largas",
+      "Para dividir un texto en párrafos",
+      "Para enlazar ideas y dar fluidez al discurso",
+      "Para reemplazar las ideas principales"
+    ],
+    "correcta": "Para enlazar ideas y dar fluidez al discurso",
+    "retroalimentacion": "Los conectores unen ideas y dan cohesión."
+  },
+  "cx-77": {
+    "area": "oratoria",
+    "enunciado": "¿Cuál de los siguientes es un recurso de persuasión en el discurso?",
+    "opciones": [
+      "Usar rimas y metáforas constantemente",
+      "Narrar hechos sin opinión",
+      "Escribir párrafos muy extensos",
+      "Apelar a las emociones del público para influir en su postura"
+    ],
+    "correcta": "Apelar a las emociones del público para influir en su postura",
+    "retroalimentacion": "Apelar a la emoción (pathos) es un recurso de persuasión."
+  },
+  "cx-78": {
+    "area": "literatura",
+    "enunciado": "¿Qué distingue a la literatura renacentista en su visión del ser humano?",
+    "opciones": [
+      "Lo retrata como un ser dominado por el sufrimiento eterno",
+      "Lo coloca en el centro, valorando la razón y la armonía",
+      "Lo muestra exclusivamente como un ser religioso",
+      "Lo presenta siempre en conflicto con la naturaleza"
+    ],
+    "correcta": "Lo coloca en el centro, valorando la razón y la armonía",
+    "retroalimentacion": "El Renacimiento pone al ser humano en el centro (humanismo)."
+  },
+  "cx-79": {
+    "area": "literatura",
+    "enunciado": "¿Qué rasgo es característico de la literatura barroca?",
+    "opciones": [
+      "Sencillez en el lenguaje y claridad directa",
+      "Expresión compleja, recargada y con contrastes fuertes",
+      "Temas científicos y filosóficos puros",
+      "Uso mínimo de figuras retóricas"
+    ],
+    "correcta": "Expresión compleja, recargada y con contrastes fuertes",
+    "retroalimentacion": "El Barroco se caracteriza por la complejidad y el contraste."
+  },
+  "cx-80": {
+    "area": "literatura",
+    "enunciado": "¿Qué buscaba la literatura neoclásica en sus obras?",
+    "opciones": [
+      "Celebrar lo irracional y lo espontáneo",
+      "Romper con toda regla estética",
+      "Enseñar a través del arte y promover la razón",
+      "Profundizar solo en emociones individuales"
+    ],
+    "correcta": "Enseñar a través del arte y promover la razón",
+    "retroalimentacion": "El Neoclasicismo valora la razón y la función didáctica del arte."
+  },
+  "cx-81": {
+    "area": "literatura",
+    "enunciado": "¿Cuál es una característica del Romanticismo literario?",
+    "opciones": [
+      "La exaltación del sentimiento, la libertad y la individualidad",
+      "El rechazo total de la emoción",
+      "El uso estricto de lenguaje científico",
+      "El enfoque exclusivo en lo cotidiano"
+    ],
+    "correcta": "La exaltación del sentimiento, la libertad y la individualidad",
+    "retroalimentacion": "El Romanticismo exalta el yo, la emoción y la libertad."
+  },
+  "cx-82": {
+    "area": "literatura",
+    "enunciado": "¿Qué relación comparten el Modernismo y la Generación del 98?",
+    "opciones": [
+      "Rechazan por completo la reflexión sobre la identidad",
+      "Surgen en un mismo periodo histórico de crisis cultural y buscan renovación",
+      "Se enfocan solo en la realidad política de España",
+      "Ambos se limitan solo a la poesía amorosa"
+    ],
+    "correcta": "Surgen en un mismo periodo histórico de crisis cultural y buscan renovación",
+    "retroalimentacion": "Ambos nacen en una época de crisis y buscan renovar la literatura."
+  },
+  "cx-83": {
+    "area": "literatura",
+    "enunciado": "¿Qué se puede observar en la poesía contemporánea hispanoamericana?",
+    "opciones": [
+      "Exclusivo uso de formas métricas clásicas",
+      "Temas exclusivamente mitológicos",
+      "Diversidad de voces, estilos y enfoques sobre la realidad social y humana",
+      "Rechazo total de la experimentación lingüística"
+    ],
+    "correcta": "Diversidad de voces, estilos y enfoques sobre la realidad social y humana",
+    "retroalimentacion": "La poesía contemporánea es plural en voces y temas."
+  },
+  "cx-84": {
+    "area": "oratoria",
+    "enunciado": "¿Cuál de los siguientes recursos fortalece la conexión emocional con la audiencia en un discurso?",
+    "opciones": [
+      "Uso excesivo de datos técnicos",
+      "Empleo de anécdotas personales",
+      "Lectura directa del texto",
+      "Hablar con voz monótona"
+    ],
+    "correcta": "Empleo de anécdotas personales",
+    "retroalimentacion": "Las anécdotas generan cercanía y emoción (pathos)."
+  },
+  "cx-85": {
+    "area": "discurso",
+    "enunciado": "Un rasgo esencial del discurso académico es:",
+    "opciones": [
+      "El lenguaje coloquial",
+      "Las opiniones sin fundamento",
+      "El uso de refranes populares",
+      "El respaldo en fuentes verificables"
+    ],
+    "correcta": "El respaldo en fuentes verificables",
+    "retroalimentacion": "El discurso académico se apoya en fuentes."
+  },
+  "cx-86": {
+    "area": "comprension",
+    "enunciado": "¿Cuál estrategia permite cuestionar la intención del autor?",
+    "opciones": ["Lectura literal", "Memorización", "Lectura inferencial", "Lectura distraída"],
+    "correcta": "Lectura inferencial",
+    "retroalimentacion": "La lectura inferencial deduce lo no explícito, incluida la intención."
+  },
+  "cx-87": {
+    "area": "literatura",
+    "enunciado": "La intertextualidad implica:",
+    "opciones": [
+      "Leer textos en diferentes idiomas",
+      "Reconocer vínculos entre obras distintas",
+      "Escribir sin referencias",
+      "Evitar comparaciones entre textos"
+    ],
+    "correcta": "Reconocer vínculos entre obras distintas",
+    "retroalimentacion": "La intertextualidad son las relaciones entre textos."
+  },
+  "cx-88": {
+    "area": "oratoria",
+    "enunciado": "En un debate formal, un participante debe:",
+    "opciones": [
+      "Respetar turnos de intervención",
+      "Interrumpir cuando no está de acuerdo",
+      "Elevar el tono para convencer",
+      "Descalificar la postura contraria"
+    ],
+    "correcta": "Respetar turnos de intervención",
+    "retroalimentacion": "El respeto a los turnos es una regla básica del debate."
+  },
+  "cx-89": {
+    "area": "comprension",
+    "enunciado": "Un buen análisis textual requiere:",
+    "opciones": [
+      "Leer solo el título",
+      "Identificar ideas principales y secundarias",
+      "Copiar frases completas",
+      "Ignorar la intención del autor"
+    ],
+    "correcta": "Identificar ideas principales y secundarias",
+    "retroalimentacion": "Identificar ideas principales y secundarias es clave para analizar."
+  },
+  "cx-90": {
+    "area": "tipos",
+    "enunciado": "En una reseña se espera que el autor:",
+    "opciones": [
+      "Copie fragmentos extensos",
+      "Evite expresar valoración personal",
+      "Ofrezca una opinión basada en argumentos",
+      "Describa solo el final"
+    ],
+    "correcta": "Ofrezca una opinión basada en argumentos",
+    "retroalimentacion": "La reseña valora con argumentos."
+  },
+  "cx-91": {
+    "area": "discurso",
+    "enunciado": "El lenguaje de los textos constitucionales se caracteriza por ser:",
+    "opciones": [
+      "Poesía libre y simbólica",
+      "Preciso y jurídico",
+      "Narrativo y subjetivo",
+      "Informal y cotidiano"
+    ],
+    "correcta": "Preciso y jurídico",
+    "retroalimentacion": "Los textos constitucionales usan un lenguaje preciso y jurídico."
+  },
+  "cx-92": {
+    "area": "literatura",
+    "enunciado": "Las vanguardias literarias buscaban:",
+    "opciones": [
+      "Romper con la estética tradicional",
+      "Imitar tradiciones clásicas",
+      "Mantener las normas poéticas",
+      "Exaltar el pasado sin cambios"
+    ],
+    "correcta": "Romper con la estética tradicional",
+    "retroalimentacion": "Las vanguardias rompen con las normas y experimentan."
+  },
+  "cx-93": {
+    "area": "literatura",
+    "enunciado": "En el realismo mágico, los elementos fantásticos:",
+    "opciones": [
+      "Se explican científicamente",
+      "Se presentan como sueños",
+      "Conviven de forma natural con lo cotidiano",
+      "Son rechazados por los personajes"
+    ],
+    "correcta": "Conviven de forma natural con lo cotidiano",
+    "retroalimentacion": "En el realismo mágico, lo extraordinario se narra como normal."
+  },
+  "cx-94": {
+    "area": "literatura",
+    "enunciado": "Un rasgo esencial de la literatura indígena es:",
+    "opciones": [
+      "Publicación en editoriales urbanas",
+      "Transmisión oral de generación en generación",
+      "Enfoque exclusivo en héroes europeos",
+      "Uso de lenguaje técnico"
+    ],
+    "correcta": "Transmisión oral de generación en generación",
+    "retroalimentacion": "La oralidad es central en la literatura indígena."
+  },
+  "cx-95": {
+    "area": "literatura",
+    "enunciado": "Los relatos fantásticos tradicionales suelen:",
+    "opciones": [
+      "Basarse en hechos reales comprobables",
+      "Eliminar toda referencia cultural",
+      "Narrar solo hechos históricos",
+      "Integrar creencias y mitos colectivos"
+    ],
+    "correcta": "Integrar creencias y mitos colectivos",
+    "retroalimentacion": "Los relatos tradicionales recogen creencias y mitos del pueblo."
+  },
+  "cx-96": {
+    "area": "literatura",
+    "enunciado": "La literatura puede reforzar la identidad cultural cuando:",
+    "opciones": [
+      "Evita referencias locales",
+      "Solo describe mundos ficticios",
+      "Representa costumbres y voces de una comunidad",
+      "Imita estilos extranjeros sin adaptación"
+    ],
+    "correcta": "Representa costumbres y voces de una comunidad",
+    "retroalimentacion": "Reflejar las voces y costumbres propias fortalece la identidad."
+  },
+  "cx-97": {
+    "area": "discurso",
+    "enunciado": "El lenguaje inclusivo busca:",
+    "opciones": [
+      "Reducir el vocabulario utilizado",
+      "Visibilizar identidades y géneros no nombrados",
+      "Eliminar el uso de pronombres",
+      "Cambiar totalmente la gramática"
+    ],
+    "correcta": "Visibilizar identidades y géneros no nombrados",
+    "retroalimentacion": "El lenguaje inclusivo busca nombrar a todos."
+  },
+  "cx-98": {
+    "area": "literatura",
+    "enunciado": "Una característica recurrente en la literatura ecuatoriana actual es:",
+    "opciones": [
+      "El exclusivo uso del castellano antiguo",
+      "La presencia de temas sociales y culturales diversos",
+      "La imitación de novelas medievales",
+      "La ausencia de autores jóvenes"
+    ],
+    "correcta": "La presencia de temas sociales y culturales diversos",
+    "retroalimentacion": "La literatura ecuatoriana contemporánea aborda temas sociales y culturales variados."
+  },
+  "cx-99": {
+    "area": "tipos",
+    "enunciado": "¿Cuál es el propósito principal de un ensayo argumentativo?",
+    "opciones": [
+      "Defender una postura con argumentos",
+      "Narrar una experiencia personal",
+      "Describir un objeto o lugar",
+      "Exponer datos sin interpretación"
+    ],
+    "correcta": "Defender una postura con argumentos",
+    "retroalimentacion": "El ensayo argumentativo defiende una tesis con razones."
+  },
+  "cx-100": {
+    "area": "tipos",
+    "enunciado": "¿Qué parte del ensayo argumentativo presenta las razones que apoyan la tesis?",
+    "opciones": ["Introducción", "Conclusión", "Desarrollo o cuerpo", "Título"],
+    "correcta": "Desarrollo o cuerpo",
+    "retroalimentacion": "El desarrollo contiene los argumentos que sostienen la tesis."
+  }
+}
