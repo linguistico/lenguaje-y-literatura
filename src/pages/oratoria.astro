@@ -1,0 +1,121 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GrabadoraOral from '@/components/GrabadoraOral.tsx';
+import TemporizadorDebate from '@/components/TemporizadorDebate.tsx';
+
+const formatos = [
+  {
+    nombre: 'Mesa redonda',
+    descripcion:
+      'Varios expertos exponen un tema desde distintos puntos de vista ante un moderador.',
+    claves: ['Turnos breves', 'Moderador que reparte la palabra', 'Cierre con ideas comunes'],
+  },
+  {
+    nombre: 'Conversatorio',
+    descripcion: 'Diálogo abierto y cercano sobre un tema, con menos rigidez que un debate.',
+    claves: ['Escucha activa', 'Preguntas abiertas', 'Ambiente de respeto'],
+  },
+  {
+    nombre: 'Foro',
+    descripcion: 'El público opina y pregunta después de una exposición inicial.',
+    claves: ['Moderación del turno', 'Preguntas concretas', 'Respuestas claras'],
+  },
+  {
+    nombre: 'Recital',
+    descripcion: 'Lectura en voz alta de poemas o textos propios con expresividad.',
+    claves: ['Dicción y ritmo', 'Pausas intencionadas', 'Contacto con el público'],
+  },
+  {
+    nombre: 'Debate',
+    descripcion: 'Dos posturas defienden ideas con argumentos, bajo reglas y tiempos.',
+    claves: ['Argumentar, no insultar', 'Escuchar para refutar', 'Concluir con fuerza'],
+  },
+];
+
+const rubrica = [
+  { criterio: 'Estructura', pregunta: '¿Tiene introducción, desarrollo y conclusión claras?' },
+  { criterio: 'Voz', pregunta: '¿Se escucha bien? ¿Usa pausas y cambia el tono?' },
+  { criterio: 'Lenguaje no verbal', pregunta: '¿Mira al público? ¿Acompaña con gestos naturales?' },
+  { criterio: 'Argumentos', pregunta: '¿Sus razones son sólidas y con ejemplos?' },
+  { criterio: 'Tiempo', pregunta: '¿Respeta el tiempo asignado sin apurarse ni alargarse?' },
+];
+---
+
+<BaseLayout
+  titulo="Oratoria y debate"
+  descripcion="Practica tu voz, aprende formatos orales y simula un debate con cronómetro."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Oralidad
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Centro de oratoria y debate
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Hablar en público se entrena. Aquí puedes ensayar tu voz, conocer formatos de participación y
+      preparar un debate.
+    </p>
+  </header>
+
+  <section aria-labelledby="formatos" class="mt-10">
+    <h2 id="formatos" class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Formatos de participación oral
+    </h2>
+    <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {formatos.map((f) => (
+        <li class="rounded-2xl border border-ink-100 bg-white p-5 dark:border-ink-800 dark:bg-ink-800">
+          <h3 class="font-serif text-lg font-semibold text-jade-800 dark:text-jade-300">
+            {f.nombre}
+          </h3>
+          <p class="mt-1 text-sm text-ink-600 dark:text-ink-300">{f.descripcion}</p>
+          <ul class="mt-3 space-y-1 text-xs text-ink-500 dark:text-ink-300">
+            {f.claves.map((c) => (
+              <li class="flex items-center gap-2">
+                <span class="text-jade-500" aria-hidden="true">
+                  ✓
+                </span>
+                {c}
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section aria-labelledby="ensayo" class="mt-10">
+    <h2 id="ensayo" class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Ensaya tu voz
+    </h2>
+    <p class="mt-1 mb-4 text-sm text-ink-500 dark:text-ink-300">
+      Grábate, escúchate y mejora. La grabación queda solo en tu dispositivo.
+    </p>
+    <GrabadoraOral client:visible />
+  </section>
+
+  <section aria-labelledby="rubrica-oral" class="mt-10">
+    <h2 id="rubrica-oral" class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Rúbrica de autoevaluación de la exposición
+    </h2>
+    <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+      {rubrica.map((r) => (
+        <li class="rounded-xl border border-ink-100 bg-white p-4 dark:border-ink-800 dark:bg-ink-800">
+          <p class="font-semibold text-ink-800 dark:text-arena-100">{r.criterio}</p>
+          <p class="mt-1 text-sm text-ink-600 dark:text-ink-300">{r.pregunta}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section aria-labelledby="debate" class="mt-10">
+    <h2 id="debate" class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Simulador de debate (formato Karl Popper)
+    </h2>
+    <p class="mt-1 mb-4 text-sm text-ink-500 dark:text-ink-300">
+      El formato Karl Popper enfrenta a dos equipos con turnos de apertura, refutación y conclusión.
+      Configura los tiempos y practica.
+    </p>
+    <TemporizadorDebate client:visible />
+  </section>
+</BaseLayout>
