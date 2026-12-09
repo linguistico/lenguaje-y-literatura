@@ -14,6 +14,14 @@ const {
 
 const tituloCompleto =
   titulo === 'LetraLab — Lengua y Literatura' ? titulo : `${titulo} · LetraLab`;
+
+const enlaces = [
+  { href: '/', texto: 'Inicio' },
+  { href: '/practica', texto: 'Práctica' },
+  { href: '/biblioteca', texto: 'Biblioteca' },
+  { href: '/oratoria', texto: 'Oratoria' },
+];
+const rutaActual = Astro.url.pathname;
 ---
 
 <!doctype html>
@@ -23,6 +31,11 @@ const tituloCompleto =
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:locale" content="es_EC" />
+    <meta name="twitter:card" content="summary" />
     <!-- Por defecto no indexamos: experiencia dirigida a los estudiantes. -->
     <meta name="robots" content="noindex, nofollow" />
     <meta name="color-scheme" content="light dark" />
@@ -68,27 +81,15 @@ const tituloCompleto =
           LetraLab
         </a>
         <nav aria-label="Principal" class="flex flex-wrap items-center gap-1 text-sm">
-          <a class="rounded-full px-3 py-1.5 hover:bg-jade-50 dark:hover:bg-ink-800" href="/">
-            Inicio
-          </a>
-          <a
-            class="rounded-full px-3 py-1.5 hover:bg-jade-50 dark:hover:bg-ink-800"
-            href="/practica"
-          >
-            Práctica
-          </a>
-          <a
-            class="rounded-full px-3 py-1.5 hover:bg-jade-50 dark:hover:bg-ink-800"
-            href="/biblioteca"
-          >
-            Biblioteca
-          </a>
-          <a
-            class="rounded-full px-3 py-1.5 hover:bg-jade-50 dark:hover:bg-ink-800"
-            href="/oratoria"
-          >
-            Oratoria
-          </a>
+          {enlaces.map((enlace) => (
+            <a
+              class="rounded-full px-3 py-1.5 hover:bg-jade-50 dark:hover:bg-ink-800"
+              href={enlace.href}
+              aria-current={rutaActual === enlace.href ? 'page' : undefined}
+            >
+              {enlace.texto}
+            </a>
+          ))}
         </nav>
         <ThemeToggle client:load />
       </div>

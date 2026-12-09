@@ -1,0 +1,21 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout titulo="Página no encontrada">
+  <section class="mx-auto max-w-xl py-16 text-center">
+    <p class="font-serif text-6xl font-bold text-jade-200 dark:text-jade-800">404</p>
+    <h1 class="mt-4 font-serif text-2xl font-bold text-jade-800 dark:text-jade-300">
+      No encontramos esta página
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Puede que el enlace haya cambiado. Vuelve al inicio y elige tu curso.
+    </p>
+    <a
+      href="/"
+      class="mt-6 inline-block rounded-full bg-jade-600 px-6 py-3 font-semibold text-white hover:bg-jade-700"
+    >
+      Ir al inicio
+    </a>
+  </section>
+</BaseLayout>
