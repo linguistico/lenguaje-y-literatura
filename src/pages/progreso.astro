@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PanelProgreso from '@/components/PanelProgreso.tsx';
+import Logros from '@/components/Logros.tsx';
 ---
 
 <BaseLayout
@@ -17,7 +18,8 @@ import PanelProgreso from '@/components/PanelProgreso.tsx';
     </p>
   </header>
 
-  <div class="mt-8">
+  <div class="mt-8 grid gap-6">
+    <Logros client:load />
     <PanelProgreso client:load />
   </div>
 </BaseLayout>

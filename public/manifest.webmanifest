@@ -1,0 +1,20 @@
+{
+  "name": "LetraLab — Lengua y Literatura",
+  "short_name": "LetraLab",
+  "description": "Experiencia educativa de Lengua y Literatura para EGB y BGU. Sin registros.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdfbf6",
+  "theme_color": "#128352",
+  "lang": "es-EC",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

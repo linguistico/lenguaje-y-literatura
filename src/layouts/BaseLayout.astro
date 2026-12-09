@@ -27,6 +27,9 @@ const tituloCompleto =
     <meta name="robots" content="noindex, nofollow" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#128352" />
     <script is:inline>
       // Aplica el tema guardado antes del primer pintado (evita el destello).
       try {
@@ -36,6 +39,12 @@ const tituloCompleto =
         document.documentElement.classList.toggle('dark', oscuro);
       } catch {
         /* sin localStorage disponible: se usa el tema del sistema */
+      }
+      // Registra el service worker para uso sin conexión (solo en producción).
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
       }
     </script>
   </head>
