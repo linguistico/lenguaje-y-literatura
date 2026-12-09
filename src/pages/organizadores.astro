@@ -1,0 +1,26 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import OrganizadorGrafico from '@/components/OrganizadorGrafico.tsx';
+---
+
+<BaseLayout
+  titulo="Organizadores gráficos"
+  descripcion="Crea esquemas, mapas conceptuales, cuadros comparativos y resúmenes."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Herramientas de estudio
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Organizadores gráficos
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Ordena tus ideas visualmente. Elige un tipo, complétalo y guarda tu esquema en PDF o
+      imprímelo. Todo se guarda en tu dispositivo.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <OrganizadorGrafico client:visible />
+  </div>
+</BaseLayout>

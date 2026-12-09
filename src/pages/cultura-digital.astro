@@ -1,0 +1,100 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const temas = [
+  {
+    titulo: 'Alfabetización informacional',
+    icono: '🔎',
+    descripcion:
+      'Saber buscar, evaluar y usar la información. No es creer lo primero que aparece: es verificar.',
+  },
+  {
+    titulo: 'Desinformación',
+    icono: '📢',
+    descripcion:
+      'Información falsa o engañosa que se difunde rápido. Antes de compartir, comprueba la fuente.',
+  },
+  {
+    titulo: 'Falacias',
+    icono: '🧩',
+    descripcion:
+      'Argumentos que parecen válidos pero no lo son: atacar a la persona, apelar a la emoción o generalizar.',
+  },
+  {
+    titulo: 'Huella digital',
+    icono: '👣',
+    descripcion:
+      'Todo lo que publicas deja rastro. Piensa qué imagen de ti quieres dejar en internet.',
+  },
+  {
+    titulo: 'Consumidor digital',
+    icono: '🛒',
+    descripcion:
+      'No somos solo usuarios: también consumimos contenido. Elige con criterio qué ves y compartes.',
+  },
+  {
+    titulo: 'Humanizar lo digital',
+    icono: '🤝',
+    descripcion:
+      'Detrás de cada pantalla hay personas. Escribe y responde con el mismo respeto que cara a cara.',
+  },
+];
+
+const pasos = [
+  '¿Quién lo publica? Busca al autor o medio original.',
+  '¿Cuándo? Una noticia vieja puede parecer nueva.',
+  '¿Aparece en otro medio confiable? Si nadie más lo reporta, duda.',
+  '¿Qué emoción te provoca? Si te indigna o asusta, revisa con más calma.',
+];
+---
+
+<BaseLayout
+  titulo="Cultura digital"
+  descripcion="Alfabetización informacional, falacias, desinformación y consumo crítico."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Cultura digital
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Leer y vivir en la era digital
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Internet nos da toda la información del mundo… y también toda la desinformación. Estas claves
+      te ayudan a navegar con criterio.
+    </p>
+  </header>
+
+  <section class="mt-10">
+    <h2 class="sr-only">Temas de cultura digital</h2>
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {temas.map((t) => (
+        <li class="rounded-2xl border border-ink-100 bg-white p-5 dark:border-ink-800 dark:bg-ink-800">
+          <span aria-hidden="true" class="text-3xl">
+            {t.icono}
+          </span>
+          <h3 class="mt-2 font-serif text-lg font-semibold text-jade-800 dark:text-jade-300">
+            {t.titulo}
+          </h3>
+          <p class="mt-1 text-sm text-ink-600 dark:text-ink-300">{t.descripcion}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="mt-10 rounded-2xl bg-jade-50 p-6 dark:bg-ink-800">
+    <h2 class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Antes de compartir, sigue estos pasos
+    </h2>
+    <ol class="mt-4 grid gap-3 sm:grid-cols-2">
+      {pasos.map((p, i) => (
+        <li class="flex gap-3 rounded-xl border border-jade-200 bg-white p-4 text-sm dark:border-jade-800 dark:bg-ink-900">
+          <span class="grid size-7 shrink-0 place-items-center rounded-full bg-jade-600 font-bold text-white">
+            {i + 1}
+          </span>
+          <span class="text-ink-700 dark:text-ink-200">{p}</span>
+        </li>
+      ))}
+    </ol>
+  </section>
+</BaseLayout>
