@@ -1,0 +1,54 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { cursos } from '@/lib/content';
+---
+
+<BaseLayout>
+  <section class="mx-auto max-w-2xl text-center">
+    <p class="font-serif text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Lengua y Literatura
+    </p>
+    <h1 class="mt-2 font-serif text-4xl font-bold text-jade-800 sm:text-5xl dark:text-jade-300">
+      Aprende a tu ritmo
+    </h1>
+    <p class="mt-4 text-lg text-ink-600 dark:text-ink-200">
+      Todo tu curso explicado con claridad: explicaciones, práctica y autoevaluación. Elige tu curso
+      y empieza.
+    </p>
+  </section>
+
+  <section aria-labelledby="elige-curso" class="mt-10">
+    <h2 id="elige-curso" class="sr-only">
+      Elige tu curso
+    </h2>
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {cursos.map((curso) => (
+        <li>
+          <a
+            href={`/curso/${curso.id}`}
+            class="group flex h-full flex-col rounded-2xl border border-ink-100 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-jade-300 hover:shadow-md dark:border-ink-800 dark:bg-ink-800"
+          >
+            <span class="font-serif text-2xl font-bold text-jade-700 group-hover:text-jade-600 dark:text-jade-300">
+              {curso.nombre}
+            </span>
+            <span class="mt-2 text-sm text-ink-500 dark:text-ink-300">{curso.descripcion}</span>
+            <span class="mt-4 text-sm font-semibold text-coral-600 dark:text-coral-400">
+              Entrar →
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="mt-12 rounded-2xl bg-jade-50 p-6 text-sm text-jade-900 dark:bg-ink-800 dark:text-arena-100">
+    <h2 class="font-serif text-lg font-semibold">Sin registros, sin datos personales</h2>
+    <p class="mt-2">
+      No hay cuentas ni inicio de sesión. Tu progreso se guarda solo en este dispositivo y puedes
+      borrarlo cuando quieras.
+      <a class="underline hover:text-jade-700 dark:hover:text-jade-300" href="/privacidad">
+        Leer más
+      </a>
+    </p>
+  </section>
+</BaseLayout>

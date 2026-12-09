@@ -1,0 +1,34 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { cursos } from '@/lib/content';
+import type { Curso } from '@/lib/schemas';
+
+export function getStaticPaths() {
+  return cursos.map((curso) => ({ params: { curso: curso.id }, props: { curso } }));
+}
+
+const { curso } = Astro.props as { curso: Curso };
+---
+
+<BaseLayout titulo={curso.nombre}>
+  <nav aria-label="Ruta" class="text-sm text-ink-500 dark:text-ink-300">
+    <a class="underline hover:text-jade-700 dark:hover:text-jade-300" href="/">
+      Inicio
+    </a>
+    <span aria-hidden="true"> / </span>
+    <span>{curso.nombre}</span>
+  </nav>
+
+  <header class="mt-4">
+    <h1 class="font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">{curso.nombre}</h1>
+    <p class="mt-2 max-w-2xl text-ink-600 dark:text-ink-200">{curso.descripcion}</p>
+  </header>
+
+  <section class="mt-8 rounded-2xl border border-dashed border-ink-200 bg-white/60 p-6 text-ink-600 dark:border-ink-700 dark:bg-ink-800/60 dark:text-ink-200">
+    <h2 class="font-serif text-lg font-semibold text-jade-800 dark:text-jade-300">Mapa de temas</h2>
+    <p class="mt-2 text-sm">
+      El mapa de temas de este curso se construye en la Fase 3. Aquí verás todos los temas con
+      buscador, filtros por eje y tu progreso guardado en este dispositivo.
+    </p>
+  </section>
+</BaseLayout>
