@@ -3,8 +3,10 @@
 El contenido de LetraLab son **datos**, no código. Se edita en el repositorio y el sitio se
 reconstruye solo. Nunca hay que tocar componentes para cambiar un texto.
 
-> Estado: las reglas de validación (esquema) ya existen en `src/lib/schemas.ts`. La carga de temas
-> completos se habilita en las fases 2–3. Esta guía describe el flujo previsto.
+> Estado: los temas ya se cargan desde `src/content/temas/` (archivos **MDX**) y se validan con Zod
+> en `src/content.config.ts`. Un tema solo se muestra con `publicado: true`.
+>
+> Ejemplo completo: `src/content/temas/9-egb/la-oracion-gramatical.mdx`.
 
 ## Reglas de oro
 
