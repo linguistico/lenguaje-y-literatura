@@ -1,9 +1,10 @@
 import js from '@eslint/js';
+import { defineConfig } from 'eslint/config';
 import astro from 'eslint-plugin-astro';
 import tseslint from 'typescript-eslint';
 import globals from 'globals';
 
-export default tseslint.config(
+export default defineConfig([
   { ignores: ['dist/', '.astro/', 'node_modules/', '.vercel/', 'coverage/'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
@@ -13,4 +14,4 @@ export default tseslint.config(
       globals: { ...globals.browser, ...globals.node },
     },
   },
-);
+]);
