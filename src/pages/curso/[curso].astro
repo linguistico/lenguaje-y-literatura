@@ -1,6 +1,8 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { cursos } from '@/lib/content';
+import BuscadorTemas from '@/components/BuscadorTemas.tsx';
+import { cursos, getEje } from '@/lib/content';
 import type { Curso } from '@/lib/schemas';
 
 export function getStaticPaths() {
@@ -8,6 +10,19 @@ export function getStaticPaths() {
 }
 
 const { curso } = Astro.props as { curso: Curso };
+
+const temas = (
+  await getCollection('temas', ({ data }) => data.publicado && data.curso === curso.id)
+).sort((a, b) => a.data.titulo.localeCompare(b.data.titulo, 'es'));
+
+const items = temas.map((tema) => ({
+  titulo: tema.data.titulo,
+  url: `/curso/${tema.data.curso}/${tema.id.split('/').pop()}/`,
+  eje: tema.data.eje,
+  ejeNombre: getEje(tema.data.eje)?.nombre ?? tema.data.eje,
+  dificultad: tema.data.dificultad,
+  tiempoMin: tema.data.tiempoMin,
+}));
 ---
 
 <BaseLayout titulo={curso.nombre}>
@@ -24,11 +39,13 @@ const { curso } = Astro.props as { curso: Curso };
     <p class="mt-2 max-w-2xl text-ink-600 dark:text-ink-200">{curso.descripcion}</p>
   </header>
 
-  <section class="mt-8 rounded-2xl border border-dashed border-ink-200 bg-white/60 p-6 text-ink-600 dark:border-ink-700 dark:bg-ink-800/60 dark:text-ink-200">
-    <h2 class="font-serif text-lg font-semibold text-jade-800 dark:text-jade-300">Mapa de temas</h2>
-    <p class="mt-2 text-sm">
-      El mapa de temas de este curso se construye en la Fase 3. Aquí verás todos los temas con
-      buscador, filtros por eje y tu progreso guardado en este dispositivo.
-    </p>
+  <section class="mt-8">
+    {items.length > 0 ? (
+      <BuscadorTemas client:load items={items} />
+    ) : (
+      <p class="rounded-2xl border border-dashed border-ink-200 bg-white/60 p-6 text-ink-600 dark:border-ink-700 dark:bg-ink-800/60 dark:text-ink-200">
+        El mapa completo de temas de este curso se construye en la Fase 3.
+      </p>
+    )}
   </section>
 </BaseLayout>
