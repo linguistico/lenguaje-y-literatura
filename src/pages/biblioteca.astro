@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Biblioteca from '@/components/Biblioteca.tsx';
+
+const lecturas = (await getCollection('lecturas'))
+  .map((l) => ({
+    id: l.id,
+    titulo: l.data.titulo,
+    autor: l.data.autor,
+    epoca: l.data.epoca,
+    genero: l.data.genero,
+    estadoDerechos: l.data.estadoDerechos,
+    url: `/biblioteca/${l.id}/`,
+  }))
+  .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es'));
+---
+
+<BaseLayout
+  titulo="Biblioteca de lecturas"
+  descripcion="Lecturas de dominio público con guías, glosario y preguntas por nivel."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Literatura
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Biblioteca de lecturas
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Obras de <strong>dominio público</strong> y recursos autorizados, con guía de lectura,
+      glosario y preguntas literales, inferenciales y críticas.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <Biblioteca client:load lecturas={lecturas} />
+  </div>
+</BaseLayout>

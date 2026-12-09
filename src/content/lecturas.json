@@ -1,0 +1,140 @@
+{
+  "don-quijote": {
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "epoca": "1605 / 1615",
+    "genero": "Novela",
+    "contexto": "Considerada la primera novela moderna. Narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante.",
+    "estadoDerechos": "publico",
+    "licencia": "Dominio público",
+    "fuenteUrl": "https://www.gutenberg.org/ebooks/2000",
+    "guiaLectura": [
+      "Fíjate en el contraste entre la realidad y lo que don Quijote imagina.",
+      "Observa la relación entre don Quijote y Sancho: ¿qué aporta cada uno?",
+      "Presta atención al humor y a la crítica de los libros de caballerías."
+    ],
+    "glosario": ["hidalgo", "caballería", "andante", "molino"],
+    "preguntas": [
+      {
+        "nivel": "literal",
+        "pregunta": "¿Quién es el protagonista y qué le ocurre por leer tantos libros de caballerías?"
+      },
+      {
+        "nivel": "inferencial",
+        "pregunta": "¿Por qué Sancho Panza resulta un contrapeso importante para don Quijote?"
+      },
+      {
+        "nivel": "critico",
+        "pregunta": "¿Crees que don Quijote está loco o que ve el mundo con otros ojos? Justifica con el texto."
+      }
+    ]
+  },
+  "rimas-becquer": {
+    "titulo": "Rimas",
+    "autor": "Gustavo Adolfo Bécquer",
+    "epoca": "Publicadas en 1871",
+    "genero": "Poesía lírica",
+    "contexto": "Poemas breves e íntimos que expresan el amor, la soledad y la poesía misma. Son un ejemplo claro del lirismo romántico español.",
+    "estadoDerechos": "publico",
+    "licencia": "Dominio público",
+    "fuenteUrl": "https://www.gutenberg.org/ebooks/23600",
+    "guiaLectura": [
+      "Léelos en voz alta: el ritmo también comunica.",
+      "Identifica el sentimiento que recorre cada poema.",
+      "Busca las imágenes (metáforas) que usa para hablar del amor."
+    ],
+    "glosario": ["rima", "estrofa", "metáfora", "lirismo"],
+    "preguntas": [
+      { "nivel": "literal", "pregunta": "¿Qué temas aparecen con más frecuencia en las Rimas?" },
+      {
+        "nivel": "inferencial",
+        "pregunta": "¿Qué sugiere el poema cuando habla de un amor imposible o perdido?"
+      },
+      {
+        "nivel": "critico",
+        "pregunta": "¿Crees que la poesía puede expresar sentimientos mejor que la prosa? Argumenta."
+      }
+    ]
+  },
+  "cumanda": {
+    "titulo": "Cumandá",
+    "autor": "Juan León Mera",
+    "epoca": "1879",
+    "genero": "Novela romántica",
+    "contexto": "Obra emblemática del romanticismo ecuatoriano. Ambientada en la selva amazónica, combina el amor, el paisaje y el conflicto cultural.",
+    "estadoDerechos": "publico",
+    "licencia": "Dominio público",
+    "fuenteUrl": "https://www.gutenberg.org/ebooks/18957",
+    "guiaLectura": [
+      "Observa cómo se describe el paisaje amazónico: ¿por qué es tan importante?",
+      "Fíjate en el conflicto entre dos mundos culturales.",
+      "Piensa en el papel de Cumandá como personaje femenino."
+    ],
+    "glosario": ["romanticismo", "selva", "amazónico", "idealización"],
+    "preguntas": [
+      { "nivel": "literal", "pregunta": "¿Dónde transcurre la historia y quién es Cumandá?" },
+      {
+        "nivel": "inferencial",
+        "pregunta": "¿Qué visión del «buen salvaje» o de la naturaleza propone la novela?"
+      },
+      {
+        "nivel": "critico",
+        "pregunta": "¿Cómo se representan los pueblos indígenas en la obra? ¿Qué opinas de esa mirada hoy?"
+      }
+    ]
+  },
+  "la-emancipada": {
+    "titulo": "La emancipada",
+    "autor": "Miguel Riofrío",
+    "epoca": "1863",
+    "genero": "Novela",
+    "contexto": "Considerada la primera novela ecuatoriana. Cuenta la historia de Rosaura y su lucha por decidir sobre su propia vida, en una sociedad que se lo impide.",
+    "estadoDerechos": "publico",
+    "licencia": "Dominio público",
+    "fuenteUrl": "https://www.gutenberg.org/ebooks/36563",
+    "guiaLectura": [
+      "Identifica el conflicto entre la voluntad de Rosaura y las normas de su época.",
+      "Fíjate en cómo se retrata la sociedad de entonces.",
+      "Relaciona el título con el tema de la libertad."
+    ],
+    "glosario": ["emancipación", "convención social", "libertad", "romanticismo"],
+    "preguntas": [
+      { "nivel": "literal", "pregunta": "¿Quién es la protagonista y qué desea?" },
+      {
+        "nivel": "inferencial",
+        "pregunta": "¿Qué críticas hace la novela a la sociedad de su tiempo?"
+      },
+      {
+        "nivel": "critico",
+        "pregunta": "¿Qué cambiaría hoy en una historia como la de Rosaura? ¿Qué sigue igual?"
+      }
+    ]
+  },
+  "fabula-esopo": {
+    "titulo": "Fábulas",
+    "autor": "Esopo",
+    "epoca": "Antigua Grecia",
+    "genero": "Fábula",
+    "contexto": "Relatos breves con animales que actúan como personas y terminan con una enseñanza o moraleja. Son la base de gran parte de la tradición fabulística.",
+    "estadoDerechos": "publico",
+    "licencia": "Dominio público",
+    "fuenteUrl": "https://www.gutenberg.org/ebooks/49010",
+    "guiaLectura": [
+      "Identifica la moraleja de cada fábula.",
+      "Observa qué animal representa cada virtud o defecto.",
+      "Compara dos fábulas: ¿qué tienen en común?"
+    ],
+    "glosario": ["fábula", "moraleja", "personificación", "narrador"],
+    "preguntas": [
+      { "nivel": "literal", "pregunta": "¿Qué personajes protagonizan las fábulas?" },
+      {
+        "nivel": "inferencial",
+        "pregunta": "¿Por qué el autor hace hablar a los animales en lugar de a personas?"
+      },
+      {
+        "nivel": "critico",
+        "pregunta": "¿Las moralejas siguen siendo útiles hoy? Da un ejemplo actual."
+      }
+    ]
+  }
+}

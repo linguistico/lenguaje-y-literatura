@@ -1,0 +1,87 @@
+{
+  "epica-antigua": {
+    "periodo": "s. VIII a. C.",
+    "titulo": "Épica antigua",
+    "ambito": "universal",
+    "descripcion": "Grandes relatos en verso sobre héroes y dioses. Base de la literatura occidental.",
+    "autores": ["Homero"]
+  },
+  "teatro-clasico": {
+    "periodo": "s. V a. C.",
+    "titulo": "Teatro clásico griego",
+    "ambito": "universal",
+    "descripcion": "Nace la tragedia y la comedia como espectáculo de la polis.",
+    "autores": ["Sófocles", "Eurípides", "Aristófanes"]
+  },
+  "romanticismo": {
+    "periodo": "aprox. 1800–1850",
+    "titulo": "Romanticismo",
+    "ambito": "universal",
+    "descripcion": "Predominan el sentimiento, la libertad, la naturaleza y el yo. Reacción frente a la racionalidad ilustrada.",
+    "autores": ["Víctor Hugo", "Gustavo Adolfo Bécquer", "Mary Shelley"]
+  },
+  "realismo": {
+    "periodo": "aprox. 1850–1890",
+    "titulo": "Realismo",
+    "ambito": "universal",
+    "descripcion": "La novela retrata la sociedad tal como es, con detalle y mirada crítica.",
+    "autores": ["Honoré de Balzac", "Benito Pérez Galdós", "Gustave Flaubert"]
+  },
+  "naturalismo": {
+    "periodo": "desde 1880",
+    "titulo": "Naturalismo",
+    "ambito": "universal",
+    "descripcion": "Extiende el realismo: el ser humano aparece condicionado por el ambiente y la herencia.",
+    "autores": ["Émile Zola"]
+  },
+  "modernismo": {
+    "periodo": "desde 1888",
+    "titulo": "Modernismo hispanoamericano",
+    "ambito": "latinoamerica",
+    "descripcion": "Renovación del lenguaje poético: musicalidad, color y belleza. Se suele situar su inicio en la publicación de «Azul…».",
+    "autores": ["Rubén Darío", "José Martí"]
+  },
+  "realismo-magico": {
+    "periodo": "s. XX",
+    "titulo": "Realismo mágico",
+    "ambito": "latinoamerica",
+    "descripcion": "Lo extraordinario se narra con naturalidad dentro de la vida cotidiana latinoamericana.",
+    "autores": ["Gabriel García Márquez", "Alejo Carpentier"]
+  },
+  "romanticismo-ecuatoriano": {
+    "periodo": "s. XIX",
+    "titulo": "Romanticismo ecuatoriano",
+    "ambito": "ecuador",
+    "descripcion": "La literatura nacional combina el amor, el paisaje y los proyectos de nación.",
+    "autores": ["Juan León Mera", "Miguel Riofrío"]
+  },
+  "generacion-decapitada": {
+    "periodo": "inicios del s. XX",
+    "titulo": "Generación decapitada",
+    "ambito": "ecuador",
+    "descripcion": "Grupo de poetas ecuatorianos de vida breve que llevaron el modernismo a temas íntimos y melancólicos.",
+    "autores": ["Medardo Ángel Silva", "Arturo Borja", "Ernesto Noboa y Caamaño", "Humberto Fierro"]
+  },
+  "narrativa-ecuatoriana-xx": {
+    "periodo": "s. XX",
+    "titulo": "Narrativa ecuatoriana del s. XX",
+    "ambito": "ecuador",
+    "descripcion": "La novela y el cuento abordan lo social, lo indígena y la vida urbana, con nuevas técnicas narrativas.",
+    "autores": ["Jorge Icaza", "Pablo Palacio"]
+  },
+  "poesia-ecuatoriana-xx": {
+    "periodo": "s. XX",
+    "titulo": "Poesía ecuatoriana del s. XX",
+    "ambito": "ecuador",
+    "descripcion": "Voz propia entre lo humano, lo telúrico y lo universal.",
+    "autores": ["Jorge Carrera Andrade"]
+  },
+  "literatura-manabita": {
+    "periodo": "s. XX–XXI",
+    "titulo": "Literatura manabita",
+    "ambito": "manabi",
+    "descripcion": "Letras nacidas en Manabí: el mar, el monte y la vida del pueblo como materia literaria.",
+    "autores": ["Horacio Hidrovo Velásquez"],
+    "nota": "Autores y obras por completar y verificar con el docente."
+  }
+}

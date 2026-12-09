@@ -1,0 +1,128 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Revela from '@/components/contenido/Revela.astro';
+
+export async function getStaticPaths() {
+  const lecturas = await getCollection('lecturas');
+  return lecturas.map((lectura) => ({ params: { lectura: lectura.id }, props: { lectura } }));
+}
+
+const { lectura } = Astro.props;
+const data = lectura.data;
+
+const niveles: Record<string, string> = {
+  literal: 'Nivel literal',
+  inferencial: 'Nivel inferencial',
+  critico: 'Nivel crítico',
+};
+
+const porNivel = (nivel: string) => data.preguntas.filter((p) => p.nivel === nivel);
+---
+
+<BaseLayout titulo={data.titulo} descripcion={data.contexto}>
+  <nav aria-label="Ruta" class="text-sm text-ink-500 dark:text-ink-300">
+    <a class="underline hover:text-jade-700 dark:hover:text-jade-300" href="/">
+      Inicio
+    </a>
+    <span aria-hidden="true"> / </span>
+    <a class="underline hover:text-jade-700 dark:hover:text-jade-300" href="/biblioteca">
+      Biblioteca
+    </a>
+    <span aria-hidden="true"> / </span>
+    <span>{data.titulo}</span>
+  </nav>
+
+  <header class="mt-4">
+    <h1 class="font-serif text-3xl font-bold text-jade-800 sm:text-4xl dark:text-jade-300">
+      {data.titulo}
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      {data.autor} · {data.epoca} · {data.genero}
+    </p>
+    <span
+      class={`mt-3 inline-block rounded-full px-3 py-1 text-xs ${
+        data.estadoDerechos === 'publico'
+          ? 'bg-jade-100 text-jade-800 dark:bg-jade-900/40 dark:text-jade-200'
+          : 'bg-arena-200 text-arena-900 dark:bg-arena-900/40 dark:text-arena-200'
+      }`}
+    >
+      {data.estadoDerechos === 'publico' ? '✓ Dominio público' : '⚠ Obra con derechos'}
+    </span>
+  </header>
+
+  <section class="mt-8 max-w-[var(--contenido-max)]">
+    <h2 class="font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">Contexto</h2>
+    <p class="mt-2 text-ink-700 dark:text-ink-200">{data.contexto}</p>
+
+    {data.estadoDerechos === 'protegido' && (
+      <p class="mt-3 rounded-xl bg-arena-100 p-3 text-sm text-arena-900 dark:bg-ink-800 dark:text-arena-200">
+        Esta obra aún tiene derechos. Aquí solo ofrecemos una ficha, guía y enlace a fuentes
+        legítimas; no reproducimos su texto.
+      </p>
+    )}
+
+    <h2 class="mt-8 font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+      Guía de lectura
+    </h2>
+    <ul class="mt-3 list-disc space-y-1 pl-5 text-ink-700 dark:text-ink-200">
+      {data.guiaLectura.map((item) => (
+        <li>{item}</li>
+      ))}
+    </ul>
+
+    {data.glosario.length > 0 && (
+      <>
+        <h2 class="mt-8 font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+          Glosario
+        </h2>
+        <p class="mt-3 flex flex-wrap gap-2">
+          {data.glosario.map((t) => (
+            <span class="rounded-full bg-arena-100 px-3 py-1 text-sm text-arena-900 dark:bg-ink-800 dark:text-arena-200">
+              {t}
+            </span>
+          ))}
+        </p>
+      </>
+    )}
+
+    {data.preguntas.length > 0 && (
+      <>
+        <h2 class="mt-8 font-serif text-xl font-semibold text-jade-800 dark:text-jade-300">
+          Preguntas por nivel
+        </h2>
+        <div class="mt-3 space-y-3">
+          {['literal', 'inferencial', 'critico'].map((nivel) =>
+            porNivel(nivel).length > 0 ? (
+              <div>
+                <p class="text-sm font-semibold tracking-wide text-coral-700 uppercase dark:text-coral-300">
+                  {niveles[nivel]}
+                </p>
+                {porNivel(nivel).map((p) => (
+                  <Revela titulo={p.pregunta}>
+                    <p class="text-sm text-ink-600 dark:text-ink-300">
+                      Responde con tus palabras y vuelve al texto para justificar tu respuesta.
+                    </p>
+                  </Revela>
+                ))}
+              </div>
+            ) : null,
+          )}
+        </div>
+      </>
+    )}
+
+    {data.fuenteUrl && (
+      <p class="mt-8">
+        <a
+          class="inline-block rounded-full bg-jade-600 px-5 py-2.5 font-semibold text-white hover:bg-jade-700"
+          href={data.fuenteUrl}
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Leer la obra en su fuente legítima ↗
+        </a>
+      </p>
+    )}
+  </section>
+</BaseLayout>

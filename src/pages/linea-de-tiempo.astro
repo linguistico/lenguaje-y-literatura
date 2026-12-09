@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LineaTiempo from '@/components/LineaTiempo.tsx';
+
+const ambitos: Record<string, string> = {
+  universal: 'Universal',
+  latinoamerica: 'Latinoamérica',
+  ecuador: 'Ecuador',
+  manabi: 'Manabí',
+};
+
+const eventos = (await getCollection('timeline')).map((e) => ({
+  id: e.id,
+  periodo: e.data.periodo,
+  titulo: e.data.titulo,
+  descripcion: e.data.descripcion,
+  ambito: e.data.ambito,
+  ambitoNombre: ambitos[e.data.ambito] ?? e.data.ambito,
+  autores: e.data.autores,
+  nota: e.data.nota,
+}));
+---
+
+<BaseLayout
+  titulo="Línea del tiempo literaria"
+  descripcion="Movimientos y autores de la literatura universal, latinoamericana, ecuatoriana y manabita."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Literatura
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Línea del tiempo y mapa literario
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Recorre los movimientos y autores que marcaron la literatura. Filtra por ámbito y observa cómo
+      se conectan.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <LineaTiempo client:load eventos={eventos} />
+  </div>
+</BaseLayout>

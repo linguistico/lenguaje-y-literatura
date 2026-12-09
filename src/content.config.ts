@@ -103,4 +103,46 @@ const rubricas = defineCollection({
   }),
 });
 
-export const collections = { temas, fichas, dictados, preguntas, plantillas, rubricas };
+const lecturas = defineCollection({
+  loader: file('src/content/lecturas.json'),
+  schema: z.object({
+    titulo: z.string().min(1),
+    autor: z.string().min(1),
+    epoca: z.string().min(1),
+    genero: z.string().min(1),
+    contexto: z.string().min(3),
+    estadoDerechos: z.enum(['publico', 'protegido']),
+    licencia: z.string().optional(),
+    fuenteUrl: z.url().optional(),
+    guiaLectura: z.array(z.string()).default([]),
+    glosario: z.array(z.string()).default([]),
+    preguntas: z
+      .array(
+        z.object({ nivel: z.enum(['literal', 'inferencial', 'critico']), pregunta: z.string() }),
+      )
+      .default([]),
+  }),
+});
+
+const timeline = defineCollection({
+  loader: file('src/content/timeline.json'),
+  schema: z.object({
+    periodo: z.string().min(1),
+    titulo: z.string().min(1),
+    descripcion: z.string().min(3),
+    ambito: z.enum(['universal', 'latinoamerica', 'ecuador', 'manabi']),
+    autores: z.array(z.string()).default([]),
+    nota: z.string().optional(),
+  }),
+});
+
+export const collections = {
+  temas,
+  fichas,
+  dictados,
+  preguntas,
+  plantillas,
+  rubricas,
+  lecturas,
+  timeline,
+};
