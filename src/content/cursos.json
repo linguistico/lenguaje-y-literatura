@@ -1,0 +1,37 @@
+[
+  {
+    "id": "9-egb",
+    "nombre": "9.º EGB",
+    "orden": 1,
+    "descripcion": "Noveno de Educación General Básica. Fundamentos de gramática, ortografía y lectura.",
+    "activo": true
+  },
+  {
+    "id": "10-egb",
+    "nombre": "10.º EGB",
+    "orden": 2,
+    "descripcion": "Décimo de Educación General Básica. Síntesis, tipos de texto y literatura.",
+    "activo": true
+  },
+  {
+    "id": "1-bgu",
+    "nombre": "1.º BGU",
+    "orden": 3,
+    "descripcion": "Primero de Bachillerato. Discurso, cultura digital y literatura clásica.",
+    "activo": true
+  },
+  {
+    "id": "2-bgu",
+    "nombre": "2.º BGU",
+    "orden": 4,
+    "descripcion": "Segundo de Bachillerato. Movimientos literarios, argumentación y oratoria.",
+    "activo": true
+  },
+  {
+    "id": "3-bgu",
+    "nombre": "3.º BGU",
+    "orden": 5,
+    "descripcion": "Tercero de Bachillerato. Análisis literario, argumentación y lengua.",
+    "activo": true
+  }
+]

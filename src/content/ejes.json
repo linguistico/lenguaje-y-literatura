@@ -1,0 +1,86 @@
+[
+  {
+    "id": "GRA",
+    "nombre": "Gramática y oraciones",
+    "descripcion": "Estructura de la oración, clases de palabras y relaciones sintácticas.",
+    "colorToken": "jade",
+    "orden": 1
+  },
+  {
+    "id": "ORT",
+    "nombre": "Ortografía y puntuación",
+    "descripcion": "Escritura correcta de palabras y uso de los signos de puntuación.",
+    "colorToken": "coral",
+    "orden": 2
+  },
+  {
+    "id": "LEX",
+    "nombre": "Léxico y semántica",
+    "descripcion": "Significado de las palabras, sinónimos, antónimos y campos léxicos.",
+    "colorToken": "arena",
+    "orden": 3
+  },
+  {
+    "id": "LEC",
+    "nombre": "Lectura crítica",
+    "descripcion": "Comprensión literal, inferencial y crítica de los textos.",
+    "colorToken": "jade",
+    "orden": 4
+  },
+  {
+    "id": "ESC",
+    "nombre": "Escritura",
+    "descripcion": "Planificación, redacción y revisión de textos propios.",
+    "colorToken": "coral",
+    "orden": 5
+  },
+  {
+    "id": "TIP",
+    "nombre": "Tipos de texto",
+    "descripcion": "Géneros y tipos textuales: noticia, reportaje, reseña, ensayo y más.",
+    "colorToken": "arena",
+    "orden": 6
+  },
+  {
+    "id": "LIT",
+    "nombre": "Literatura",
+    "descripcion": "Obras, autores, géneros y movimientos literarios.",
+    "colorToken": "coral",
+    "orden": 7
+  },
+  {
+    "id": "ORA",
+    "nombre": "Oralidad y oratoria",
+    "descripcion": "Hablar en público, debatir, exponer y conversar con claridad.",
+    "colorToken": "jade",
+    "orden": 8
+  },
+  {
+    "id": "SOC",
+    "nombre": "Lengua y sociedad",
+    "descripcion": "Variación lingüística, dialecto, sociolecto y diglosia.",
+    "colorToken": "jade",
+    "orden": 9
+  },
+  {
+    "id": "DIG",
+    "nombre": "Cultura digital",
+    "descripcion": "Alfabetización informacional y consumo crítico en la red.",
+    "colorToken": "coral",
+    "orden": 10
+  },
+  {
+    "id": "CIT",
+    "nombre": "Citas y fuentes",
+    "descripcion": "Citar bien, evaluar fuentes y practicar la honestidad académica.",
+    "colorToken": "arena",
+    "orden": 11
+  },
+  {
+    "id": "TRA",
+    "nombre": "Educación transversal",
+    "descripcion": "Seguridad vial, educación financiera e inserción socioemocional.",
+    "colorToken": "jade",
+    "orden": 12
+  }
+]
