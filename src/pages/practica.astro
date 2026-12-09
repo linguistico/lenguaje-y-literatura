@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Simulacro from '@/components/Simulacro.tsx';
+import { ejes } from '@/lib/content';
+
+const banco = await getCollection('preguntas');
+const preguntas = banco.map((p) => ({
+  id: p.id,
+  eje: p.data.eje,
+  dificultad: p.data.dificultad,
+  tipo: p.data.tipo,
+  enunciado: p.data.enunciado,
+  opciones: p.data.opciones,
+  correcta: p.data.correcta,
+  retroalimentacion: p.data.retroalimentacion,
+}));
+
+const mapaEjes = Object.fromEntries(ejes.map((eje) => [eje.id, eje.nombre]));
+---
+
+<BaseLayout
+  titulo="Práctica y simulacros"
+  descripcion="Practica con preguntas aleatorias del banco y guarda tu hoja de práctica en PDF."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Autoevaluación
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Práctica y simulacros
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Preguntas aleatorias del banco, corrección automática con explicación y opción de imprimir tu
+      hoja para trabajarla en clase.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <Simulacro client:load preguntas={preguntas} ejes={mapaEjes} />
+  </div>
+</BaseLayout>

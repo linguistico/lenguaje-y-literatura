@@ -1,0 +1,149 @@
+{
+  "q-gra-01": {
+    "curso": "9-egb",
+    "eje": "GRA",
+    "dificultad": 1,
+    "tipo": "opcion-multiple",
+    "enunciado": "En «La abuela teje un sombrero de paja», ¿cuál es el sujeto?",
+    "opciones": ["La abuela", "teje", "un sombrero", "de paja"],
+    "correcta": "La abuela",
+    "retroalimentacion": "El sujeto es «La abuela»: indica quién realiza la acción.",
+    "etiquetas": ["oración", "sujeto"]
+  },
+  "q-gra-02": {
+    "curso": "9-egb",
+    "eje": "GRA",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Cuál oración tiene sujeto tácito u omitido?",
+    "opciones": ["Corrimos hasta la playa.", "El perro ladra.", "Ana lee.", "Los niños juegan."],
+    "correcta": "Corrimos hasta la playa.",
+    "retroalimentacion": "«Corrimos» no muestra el sujeto escrito, pero se sobreentiende «nosotros».",
+    "etiquetas": ["sujeto tácito"]
+  },
+  "q-gra-03": {
+    "curso": "9-egb",
+    "eje": "GRA",
+    "dificultad": 3,
+    "tipo": "verdadero-falso",
+    "enunciado": "«Estudié mucho y aprobé el examen» es una oración compuesta.",
+    "opciones": ["Verdadero", "Falso"],
+    "correcta": "Verdadero",
+    "retroalimentacion": "Tiene dos predicados unidos por «y»: es una oración compuesta coordinada.",
+    "etiquetas": ["oración compuesta", "coordinación"]
+  },
+  "q-ort-01": {
+    "curso": "9-egb",
+    "eje": "ORT",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Qué oración usa correctamente la tilde diacrítica?",
+    "opciones": [
+      "Sé que él vendrá.",
+      "Se que el vendra.",
+      "Sé que el vendrá.",
+      "Se que él vendra."
+    ],
+    "correcta": "Sé que él vendrá.",
+    "retroalimentacion": "«Sé» (verbo saber) y «él» (pronombre) llevan tilde diacrítica; «vendrá» es aguda terminada en vocal.",
+    "etiquetas": ["tilde diacrítica"]
+  },
+  "q-ort-02": {
+    "curso": "9-egb",
+    "eje": "ORT",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Cuál palabra está bien escrita con h?",
+    "opciones": ["hielo", "ielo", "hyelo", "yelo"],
+    "correcta": "hielo",
+    "retroalimentacion": "«Hielo» se escribe con h; además empieza con «hie-», siempre con h.",
+    "etiquetas": ["grafía h"]
+  },
+  "q-ort-03": {
+    "curso": "9-egb",
+    "eje": "ORT",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿En qué caso se usan bien los dos puntos?",
+    "opciones": ["Era una sola cosa: valentía.", "Quiero: agua.", "Llegó: tarde.", "Comió: arroz."],
+    "correcta": "Era una sola cosa: valentía.",
+    "retroalimentacion": "Los dos puntos anuncian una explicación o conclusión; nunca van entre el verbo y su objeto.",
+    "etiquetas": ["dos puntos"]
+  },
+  "q-lex-01": {
+    "curso": "9-egb",
+    "eje": "LEX",
+    "dificultad": 1,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Cuál es un antónimo de «generoso»?",
+    "opciones": ["egoísta", "amable", "servicial", "atento"],
+    "correcta": "egoísta",
+    "retroalimentacion": "«Generoso» y «egoísta» son opuestos: uno da, el otro se reserva todo.",
+    "etiquetas": ["antónimos"]
+  },
+  "q-lit-01": {
+    "curso": "9-egb",
+    "eje": "LIT",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Cuál es una característica del mito?",
+    "opciones": [
+      "Explica el origen del mundo con dioses y héroes",
+      "Relata noticias actuales",
+      "Enseña un experimento",
+      "Es siempre un chiste"
+    ],
+    "correcta": "Explica el origen del mundo con dioses y héroes",
+    "retroalimentacion": "El mito es un relato sagrado y tradicional que explica el origen de las cosas.",
+    "etiquetas": ["mito"]
+  },
+  "q-ora-01": {
+    "curso": "9-egb",
+    "eje": "ORA",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "Dar datos y ejemplos para convencer apela al…",
+    "opciones": ["logos", "pathos", "ethos", "ritmo"],
+    "correcta": "logos",
+    "retroalimentacion": "El logos apela a la razón mediante argumentos, datos y ejemplos.",
+    "etiquetas": ["oratoria", "logos"]
+  },
+  "q-lec-01": {
+    "curso": "9-egb",
+    "eje": "LEC",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "Un aviso que dice «Apague la luz al salir» tiene el propósito de…",
+    "opciones": [
+      "indicar una acción",
+      "narrar un cuento",
+      "describir un paisaje",
+      "expresar un deseo"
+    ],
+    "correcta": "indicar una acción",
+    "retroalimentacion": "Su propósito comunicativo es instructivo: pide una acción concreta.",
+    "etiquetas": ["propósito comunicativo"]
+  },
+  "q-cit-01": {
+    "curso": "9-egb",
+    "eje": "CIT",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "¿Qué signos se usan para una cita textual?",
+    "opciones": ["Comillas", "Paréntesis", "Guion", "Punto y coma"],
+    "correcta": "Comillas",
+    "retroalimentacion": "La cita textual reproduce palabras exactas y se enmarca entre comillas.",
+    "etiquetas": ["citas"]
+  },
+  "q-soc-01": {
+    "curso": "9-egb",
+    "eje": "SOC",
+    "dificultad": 2,
+    "tipo": "opcion-multiple",
+    "enunciado": "Que en la Costa digan «pana» y en la Sierra «amigo» es un ejemplo de…",
+    "opciones": ["variación geográfica", "error ortográfico", "cita textual", "oración compuesta"],
+    "correcta": "variación geográfica",
+    "retroalimentacion": "Las palabras cambian según la región: eso es variación geográfica o diatónica.",
+    "etiquetas": ["variación lingüística"]
+  }
+}

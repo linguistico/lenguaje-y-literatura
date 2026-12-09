@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dic-01",
+    "nivel": 1,
+    "texto": "El huerto tiene hierbas aromáticas y hortalizas."
+  },
+  {
+    "id": "dic-02",
+    "nivel": 1,
+    "texto": "Ahora voy a la escuela; luego regreso a casa."
+  },
+  {
+    "id": "dic-03",
+    "nivel": 2,
+    "texto": "Él dijo que aún no había llegado, pero yo sé que sí."
+  },
+  {
+    "id": "dic-04",
+    "nivel": 2,
+    "texto": "Manta, ciudad del mar y del pescador, celebra su aniversario."
+  },
+  {
+    "id": "dic-05",
+    "nivel": 2,
+    "texto": "Trajo tres cosas: pan, queso y un poco de miel."
+  },
+  {
+    "id": "dic-06",
+    "nivel": 3,
+    "texto": "Si tú me das el libro, yo te presto el cuaderno."
+  },
+  {
+    "id": "dic-07",
+    "nivel": 3,
+    "texto": "Había una vez un viejo pescador que vivía junto al faro."
+  },
+  {
+    "id": "dic-08",
+    "nivel": 3,
+    "texto": "¡Qué hermosa es la bahía de Manta al atardecer!"
+  }
+]

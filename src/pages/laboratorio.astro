@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LaboratorioDictado from '@/components/LaboratorioDictado.tsx';
+
+const dictados = (await getCollection('dictados'))
+  .map((d) => ({ id: d.id, texto: d.data.texto, nivel: d.data.nivel }))
+  .sort((a, b) => a.nivel - b.nivel || a.id.localeCompare(b.id));
+---
+
+<BaseLayout
+  titulo="Laboratorio de dictado"
+  descripcion="Mejora tu ortografía con dictados en voz alta y tu banco personal de errores."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Ortografía
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Laboratorio de dictado
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Escucha, escribe y comprueba. Tus errores se guardan en este dispositivo y vuelven a aparecer
+      para repasarlos.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <LaboratorioDictado client:load dictados={dictados} />
+  </div>
+</BaseLayout>

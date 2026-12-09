@@ -53,4 +53,29 @@ const fichas = defineCollection({
   }),
 });
 
-export const collections = { temas, fichas };
+const dictados = defineCollection({
+  loader: file('src/content/dictados.json'),
+  schema: z.object({
+    texto: z.string().min(3),
+    nivel: z.union([z.literal(1), z.literal(2), z.literal(3)]).default(1),
+  }),
+});
+
+const preguntas = defineCollection({
+  loader: file('src/content/preguntas.json'),
+  schema: z.object({
+    curso: z.enum(CURSO_IDS),
+    temaId: z.string().optional(),
+    eje: z.enum(EJE_IDS),
+    dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    destreza: z.string().optional(),
+    tipo: z.enum(['opcion-multiple', 'verdadero-falso']),
+    enunciado: z.string().min(3),
+    opciones: z.array(z.string()).min(2),
+    correcta: z.string(),
+    retroalimentacion: z.string().min(3),
+    etiquetas: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { temas, fichas, dictados, preguntas };
