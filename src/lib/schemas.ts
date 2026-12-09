@@ -1,24 +1,12 @@
 import { z } from 'zod';
+import { CURSO_IDS, EJE_IDS, TIPOS_ACTIVIDAD } from './taxonomy.ts';
+
+export { CURSO_IDS, EJE_IDS, TIPOS_ACTIVIDAD };
 
 /**
  * Esquemas de contenido de LetraLab.
  * El contenido son DATOS: se valida aquí y el build falla si algo no cumple.
  */
-
-export const EJE_IDS = [
-  'GRA', // Gramática y construcción de oraciones
-  'ORT', // Ortografía y puntuación
-  'LEX', // Léxico y semántica
-  'LEC', // Comprensión lectora y lectura crítica
-  'ESC', // Producción de textos (escritura)
-  'TIP', // Tipos y géneros textuales
-  'LIT', // Literatura y movimientos
-  'ORA', // Oralidad, oratoria y debate
-  'SOC', // Lengua y sociedad
-  'DIG', // Cultura digital y alfabetización informacional
-  'CIT', // Citas, fuentes y honestidad académica
-  'TRA', // Educación transversal
-] as const;
 
 export const ejeIdSchema = z.enum(EJE_IDS);
 
@@ -29,8 +17,6 @@ export const ejeSchema = z.object({
   colorToken: z.string().min(3),
   orden: z.number().int().positive(),
 });
-
-export const CURSO_IDS = ['9-egb', '10-egb', '1-bgu', '2-bgu', '3-bgu'] as const;
 
 export const cursoIdSchema = z.enum(CURSO_IDS);
 
@@ -47,41 +33,7 @@ export const dificultadSchema = z.union([z.literal(1), z.literal(2), z.literal(3
 /** Estado editorial del contenido generado o pendiente. */
 export const estadoRevisionSchema = z.enum(['borrador', 'ia-pendiente', 'revisado-docente']);
 
-export const TIPOS_ACTIVIDAD = [
-  'opcion-multiple',
-  'completar',
-  'ordenar',
-  'emparejar',
-  'arrastrar-soltar',
-  'clasificar',
-  'corregir-errores',
-  'dictado',
-  'subrayado',
-  'analisis-guiado',
-  'redaccion',
-  'verdadero-falso',
-  'linea-tiempo',
-  'organizador-grafico',
-  'juego-roles',
-  'practica-oral',
-  'debate',
-] as const;
-
 export const tipoActividadSchema = z.enum(TIPOS_ACTIVIDAD);
-
-export const actividadSchema = z.object({
-  id: z.string().min(3),
-  tipo: tipoActividadSchema,
-  enunciado: z.string().min(3),
-  opciones: z.array(z.string()).optional(),
-  correcta: z.union([z.string(), z.array(z.string())]).optional(),
-  retroalimentacion: z.string().min(3),
-  dificultad: dificultadSchema,
-  eje: ejeIdSchema,
-  tiempoMin: z.number().int().positive().optional(),
-  rubricaId: z.string().optional(),
-  audioId: z.string().optional(),
-});
 
 export const bloqueTipoSchema = z.enum([
   'activacion',
@@ -94,6 +46,21 @@ export const bloqueTipoSchema = z.enum([
   'autoevaluacion',
   'ampliacion',
 ]);
+
+export const actividadSchema = z.object({
+  id: z.string().min(3),
+  tipo: tipoActividadSchema,
+  bloque: bloqueTipoSchema.default('practica-guiada'),
+  enunciado: z.string().min(3),
+  opciones: z.array(z.string()).optional(),
+  correcta: z.union([z.string(), z.array(z.string())]).optional(),
+  retroalimentacion: z.string().min(3),
+  dificultad: dificultadSchema,
+  eje: ejeIdSchema,
+  tiempoMin: z.number().int().positive().optional(),
+  rubricaId: z.string().optional(),
+  audioId: z.string().optional(),
+});
 
 export const bloqueSchema = z.object({
   tipo: bloqueTipoSchema,
@@ -117,6 +84,17 @@ export const temaSchema = z.object({
   publicado: z.boolean().default(false),
   estadoRevision: estadoRevisionSchema.default('borrador'),
   version: z.number().int().nonnegative().default(1),
+  activacion: z.string().min(3).optional(),
+  resumen: z.string().min(3).optional(),
+  ampliacion: z
+    .array(
+      z.object({
+        titulo: z.string().min(3),
+        descripcion: z.string().min(3),
+        url: z.url().optional(),
+      }),
+    )
+    .default([]),
   bloques: z.array(bloqueSchema).default([]),
   obrasVinculadas: z.array(z.string()).default([]),
   glosario: z.array(z.string()).default([]),
