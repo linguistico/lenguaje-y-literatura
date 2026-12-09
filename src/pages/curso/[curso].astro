@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import MapaTemas from '@/components/MapaTemas.tsx';
 import { cursos, getEje } from '@/lib/content';
+import { fichasDeCurso } from '@/lib/fichas';
 
 export function getStaticPaths() {
   return cursos.map((curso) => ({ params: { curso: curso.id }, props: { curso } }));
@@ -10,23 +11,20 @@ export function getStaticPaths() {
 
 const { curso } = Astro.props;
 
-const fichas = (await getCollection('fichas')).filter((ficha) =>
-  ficha.id.startsWith(`${curso.id}/`),
-);
 const publicados = new Set(
   (await getCollection('temas', ({ data }) => data.publicado)).map((tema) => tema.id),
 );
 
-const items = fichas.map((ficha) => {
+const items = fichasDeCurso(curso.id).map((ficha) => {
   const slug = ficha.id.split('/')[1] ?? ficha.id;
   return {
     id: ficha.id,
-    titulo: ficha.data.titulo,
+    titulo: ficha.titulo,
     url: `/curso/${curso.id}/${slug}/`,
-    eje: ficha.data.eje,
-    ejeNombre: getEje(ficha.data.eje)?.nombre ?? ficha.data.eje,
-    dificultad: ficha.data.dificultad,
-    tiempoMin: ficha.data.tiempoMin,
+    eje: ficha.eje,
+    ejeNombre: getEje(ficha.eje)?.nombre ?? ficha.eje,
+    dificultad: ficha.dificultad,
+    tiempoMin: ficha.tiempoMin,
     disponible: publicados.has(ficha.id),
   };
 });

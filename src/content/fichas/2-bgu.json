@@ -1,0 +1,95 @@
+{
+  "la-construccion-sustantiva": { "titulo": "La construcción sustantiva", "eje": "GRA" },
+  "ortografia": { "titulo": "Ortografía", "eje": "ORT" },
+  "verbos-regulares-e-irregulares": { "titulo": "Verbos regulares e irregulares", "eje": "GRA" },
+  "signos-de-puntuacion": { "titulo": "Signos de puntuación", "eje": "ORT" },
+  "abreviaturas-de-palabras": { "titulo": "Abreviaturas de palabras", "eje": "ORT" },
+  "sinonimos-y-antonimos": { "titulo": "Sinónimos y antónimos", "eje": "LEX" },
+  "uso-del-diccionario": { "titulo": "Uso del diccionario", "eje": "LEX" },
+  "dictado": { "titulo": "Dictado", "eje": "ORT" },
+  "lectura-critica": { "titulo": "Lectura crítica", "eje": "LEC" },
+  "literatura-universal": { "titulo": "Literatura Universal", "eje": "LIT" },
+  "el-internet": { "titulo": "El internet", "eje": "DIG" },
+  "el-recital": { "titulo": "El recital", "eje": "ORA" },
+  "el-proposito-comunicativo": {
+    "titulo": "El propósito comunicativo: formas de discurso oral",
+    "eje": "LEC"
+  },
+  "la-coherencia": { "titulo": "La coherencia y la cohesión", "eje": "ESC" },
+  "el-romanticismo": { "titulo": "El romanticismo: el romanticismo social", "eje": "LIT" },
+  "la-literatura-de-ciencia-ficcion": {
+    "titulo": "La literatura de ciencia ficción",
+    "eje": "LIT"
+  },
+  "el-periodico": { "titulo": "El periódico", "eje": "TIP" },
+  "base-teorica-de-la-oratoria": { "titulo": "Base teórica de la oratoria", "eje": "ORA" },
+  "la-historia-de-la-biblioteca": { "titulo": "La historia de la biblioteca", "eje": "DIG" },
+  "la-entrevista": { "titulo": "La entrevista", "eje": "TIP" },
+  "niveles-de-lectura": { "titulo": "Niveles de lectura", "eje": "LEC" },
+  "escribe-tu-propia-historia": {
+    "titulo": "Escribe tu propia historia: proceso de redacción",
+    "eje": "ESC"
+  },
+  "el-realismo-y-el-naturalismo": { "titulo": "El realismo y el naturalismo", "eje": "LIT" },
+  "poetas-manabitas": { "titulo": "Poetas manabitas", "eje": "LIT" },
+  "novela-y-narraciones-manabitas": { "titulo": "Novela y narraciones manabitas", "eje": "LIT" },
+  "el-realismo-magico-de-gabriel-garcia-marquez": {
+    "titulo": "El realismo mágico de Gabriel García Márquez",
+    "eje": "LIT"
+  },
+  "el-analisis-contextual": { "titulo": "El análisis contextual", "eje": "LEC" },
+  "bases-conceptuales-de-la-oratoria": {
+    "titulo": "Bases conceptuales de la oratoria",
+    "eje": "ORA"
+  },
+  "insercion-socioemocional": { "titulo": "Inserción socioemocional", "eje": "TRA" },
+  "la-escritura-digital": { "titulo": "La escritura digital", "eje": "DIG" },
+  "la-conferencia": { "titulo": "La conferencia: tipos", "eje": "ORA" },
+  "tecnicas-de-estudio": { "titulo": "Técnicas de estudio: esquema, mapa y resumen", "eje": "ESC" },
+  "la-critica": { "titulo": "La crítica: el comentario", "eje": "TIP" },
+  "el-romanticismo-poetico": { "titulo": "El romanticismo poético", "eje": "LIT" },
+  "el-modernismo": { "titulo": "El modernismo", "eje": "LIT" },
+  "pasos-en-la-literatura-ecuatoriana-en-el-siglo-xxi": {
+    "titulo": "Literatura ecuatoriana del siglo XXI: poesía contemporánea",
+    "eje": "LIT"
+  },
+  "la-cultura-digital": { "titulo": "La cultura digital", "eje": "DIG" },
+  "la-narracion-oral": {
+    "titulo": "La narración oral: elementos y narrador antiguo",
+    "eje": "ORA"
+  },
+  "la-novela-ecuatoriana": { "titulo": "La novela ecuatoriana", "eje": "LIT" },
+  "bibliotecas-digitales": { "titulo": "Bibliotecas digitales", "eje": "DIG" },
+  "estructura-de-un-texto-argumentativo": {
+    "titulo": "Estructura de un texto argumentativo",
+    "eje": "TIP"
+  },
+  "principales-escritores-ecuatorianos-en-la-narrativa-del-siglo-xx": {
+    "titulo": "Principales escritores ecuatorianos de la narrativa del siglo XX",
+    "eje": "LIT"
+  },
+  "tematicas-actuales-en-la-oratoria": {
+    "titulo": "Temáticas actuales en la oratoria",
+    "eje": "ORA"
+  },
+  "educacion-financiera": { "titulo": "Educación financiera", "eje": "TRA" },
+  "anglicismos": { "titulo": "Anglicismos", "eje": "SOC" },
+  "debates-y-discusion": { "titulo": "Diferencias entre debate y discusión", "eje": "ORA" },
+  "contraste-y-comparacion": { "titulo": "Contraste y comparación", "eje": "LEC" },
+  "el-texto-argumentativo": { "titulo": "El texto argumentativo", "eje": "TIP" },
+  "autoras-ecuatorianas": { "titulo": "Autoras ecuatorianas", "eje": "LIT" },
+  "la-generacion-decapitada": { "titulo": "La generación decapitada", "eje": "LIT" },
+  "el-debate": { "titulo": "El debate", "eje": "ORA" },
+  "la-oratoria-como-base-de-comunicacion-asertiva": {
+    "titulo": "La oratoria como base de comunicación asertiva",
+    "eje": "ORA"
+  },
+  "tendencias-en-la-cultura-digital": {
+    "titulo": "Tendencias en la cultura digital",
+    "eje": "DIG"
+  },
+  "busqueda-de-informacion": { "titulo": "Búsqueda de información", "eje": "DIG" },
+  "el-debate-karl-popper": { "titulo": "El debate Karl Popper: formato y reglas", "eje": "ORA" },
+  "los-organizadores-graficos": { "titulo": "Los organizadores gráficos", "eje": "ESC" },
+  "el-texto-web": { "titulo": "El texto web", "eje": "DIG" }
+}

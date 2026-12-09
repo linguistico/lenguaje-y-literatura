@@ -1,0 +1,112 @@
+{
+  "la-construccion-sustantiva": { "titulo": "La construcción sustantiva", "eje": "GRA" },
+  "ortografia": { "titulo": "Ortografía", "eje": "ORT" },
+  "verbos-regulares-e-irregulares": { "titulo": "Verbos regulares e irregulares", "eje": "GRA" },
+  "signos-de-puntuacion": { "titulo": "Signos de puntuación", "eje": "ORT" },
+  "abreviaturas-de-palabras": { "titulo": "Abreviaturas de palabras", "eje": "ORT" },
+  "sinonimos-y-antonimos": { "titulo": "Sinónimos y antónimos", "eje": "LEX" },
+  "uso-del-diccionario": { "titulo": "Uso del diccionario", "eje": "LEX" },
+  "dictado": { "titulo": "Dictado", "eje": "ORT" },
+  "lectura-critica": { "titulo": "Lectura crítica", "eje": "LEC" },
+  "literatura-universal": { "titulo": "Literatura Universal", "eje": "LIT" },
+  "variaciones-linguisticas-socioculturales": {
+    "titulo": "Variaciones lingüísticas socioculturales",
+    "eje": "SOC"
+  },
+  "contradicciones-distorsiones-y-desviaciones-en-el-discurso-oral": {
+    "titulo": "Contradicciones, distorsiones y desviaciones en el discurso oral",
+    "eje": "LEC"
+  },
+  "la-lectura-silenciosa": { "titulo": "La lectura silenciosa", "eje": "LEC" },
+  "estructura-argumentativa-y-contraargumentos": {
+    "titulo": "Estructura argumentativa y contraargumentos",
+    "eje": "TIP"
+  },
+  "literatura-ecuatoriana-del-siglo-xix": {
+    "titulo": "Literatura ecuatoriana del siglo XIX",
+    "eje": "LIT"
+  },
+  "carta-a-garcia": { "titulo": "Carta a García", "eje": "LIT" },
+  "microcuento": { "titulo": "Microcuento", "eje": "LIT" },
+  "bases-teoricas-de-la-oratoria": { "titulo": "Bases teóricas de la oratoria", "eje": "ORA" },
+  "insercion-socioemocional": { "titulo": "Inserción socioemocional", "eje": "TRA" },
+  "consecuencias-de-la-diglosia-en-los-derechos-colectivos": {
+    "titulo": "Consecuencias de la diglosia en los derechos colectivos",
+    "eje": "SOC"
+  },
+  "los-recursos-del-discurso-oral": { "titulo": "Los recursos del discurso oral", "eje": "ORA" },
+  "el-contexto-de-una-obra-literaria": {
+    "titulo": "El contexto de una obra literaria",
+    "eje": "LIT"
+  },
+  "formulacion-de-argumentos": { "titulo": "Formulación de argumentos", "eje": "ORA" },
+  "narrativa-ecuatoriana-del-siglo-xix": {
+    "titulo": "Narrativa ecuatoriana del siglo XIX",
+    "eje": "LIT"
+  },
+  "lengua-y-discriminacion": { "titulo": "Lengua y discriminación", "eje": "SOC" },
+  "elementos-paralinguisticos-y-no-verbales-del-discurso": {
+    "titulo": "Elementos paralingüísticos y no verbales del discurso",
+    "eje": "ORA"
+  },
+  "analisis-de-forma-y-fondo-en-textos-academicos": {
+    "titulo": "Análisis de forma y fondo en textos académicos",
+    "eje": "LEC"
+  },
+  "fuentes-confiables-de-informacion": {
+    "titulo": "Fuentes confiables de información",
+    "eje": "DIG"
+  },
+  "poetas-ecuatorianos-del-siglo-xix": {
+    "titulo": "Poetas ecuatorianos del siglo XIX",
+    "eje": "LIT"
+  },
+  "oratoria-para-la-vida": { "titulo": "Oratoria para la vida", "eje": "ORA" },
+  "analisis-literario-de-la-obra-la-entendida": {
+    "titulo": "Análisis literario de la obra «La entendida»",
+    "eje": "LIT"
+  },
+  "educacion-financiera": { "titulo": "Educación financiera", "eje": "TRA" },
+  "variedades-linguisticas-en-los-medios-de-comunicacion": {
+    "titulo": "Variedades lingüísticas en los medios de comunicación",
+    "eje": "SOC"
+  },
+  "exposicion-oral": { "titulo": "Exposición oral", "eje": "ORA" },
+  "literatura-en-formato-digital": { "titulo": "Literatura en formato digital", "eje": "DIG" },
+  "el-blog": { "titulo": "El blog", "eje": "DIG" },
+  "principales-figuras-narrativas-ecuatorianas": {
+    "titulo": "Principales figuras narrativas ecuatorianas",
+    "eje": "LIT"
+  },
+  "implicaciones-socioculturales-de-la-cultura": {
+    "titulo": "Implicaciones socioculturales de la cultura",
+    "eje": "SOC"
+  },
+  "el-debate": { "titulo": "El debate", "eje": "ORA" },
+  "aplicacion-de-criterios-en-el-analisis-de-fuentes": {
+    "titulo": "Aplicación de criterios en el análisis de fuentes",
+    "eje": "DIG"
+  },
+  "tecnicas-de-revision-en-el-proceso-de-escritura": {
+    "titulo": "Técnicas de revisión en el proceso de escritura",
+    "eje": "ESC"
+  },
+  "poesia-ecuatoriana-en-el-siglo-xx": {
+    "titulo": "Poesía ecuatoriana en el siglo XX",
+    "eje": "LIT"
+  },
+  "tendencias-de-la-cultura-digital": {
+    "titulo": "Tendencias de la cultura digital",
+    "eje": "DIG"
+  },
+  "el-foro": { "titulo": "El foro", "eje": "ORA" },
+  "los-organizadores-graficos": { "titulo": "Los organizadores gráficos", "eje": "ESC" },
+  "recursos-estilisticos-y-semanticos-para-persuadir-a-los-lectores": {
+    "titulo": "Recursos estilísticos y semánticos para persuadir",
+    "eje": "ESC"
+  },
+  "literatura-ecuatoriana-en-el-siglo-xxi": {
+    "titulo": "Literatura ecuatoriana en el siglo XXI",
+    "eje": "LIT"
+  }
+}

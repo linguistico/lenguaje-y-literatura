@@ -41,18 +41,6 @@ const temas = defineCollection({
   }),
 });
 
-const fichas = defineCollection({
-  loader: file('src/content/fichas.json'),
-  schema: z.object({
-    titulo: z.string().min(3),
-    eje: z.enum(EJE_IDS),
-    dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]).default(2),
-    tiempoMin: z.number().int().positive().default(15),
-    prerrequisitos: z.array(z.string()).default([]),
-    estadoRevision: z.enum(['borrador', 'ia-pendiente', 'revisado-docente']).default('borrador'),
-  }),
-});
-
 const dictados = defineCollection({
   loader: file('src/content/dictados.json'),
   schema: z.object({
@@ -138,7 +126,6 @@ const timeline = defineCollection({
 
 export const collections = {
   temas,
-  fichas,
   dictados,
   preguntas,
   plantillas,

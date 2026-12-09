@@ -1,0 +1,93 @@
+{
+  "la-construccion-sustantiva": { "titulo": "La construcción sustantiva", "eje": "GRA" },
+  "ortografia": { "titulo": "Ortografía", "eje": "ORT" },
+  "verbos-regulares-e-irregulares": { "titulo": "Verbos regulares e irregulares", "eje": "GRA" },
+  "signos-de-puntuacion": { "titulo": "Signos de puntuación", "eje": "ORT" },
+  "abreviaturas-de-palabras": { "titulo": "Abreviaturas de palabras", "eje": "ORT" },
+  "sinonimos-y-antonimos": { "titulo": "Sinónimos y antónimos", "eje": "LEX" },
+  "uso-del-diccionario": { "titulo": "Uso del diccionario", "eje": "LEX" },
+  "dictado": { "titulo": "Dictado", "eje": "ORT" },
+  "lectura-critica": { "titulo": "Lectura crítica", "eje": "LEC" },
+  "literatura-universal": { "titulo": "Literatura Universal", "eje": "LIT" },
+  "popol-vuh": { "titulo": "Popol Vuh", "eje": "LIT" },
+  "textos-escritos-en-india-y-la-america-prehispanica": {
+    "titulo": "Textos escritos en India y la América prehispánica",
+    "eje": "LIT"
+  },
+  "el-contexto-en-la-comunicacion": { "titulo": "El contexto en la comunicación", "eje": "LEC" },
+  "la-oracion-simple": { "titulo": "La oración simple", "eje": "GRA" },
+  "adverbios-terminados-en-mente": { "titulo": "Adverbios terminados en -mente", "eje": "GRA" },
+  "seleccionar-fuentes-de-informacion": {
+    "titulo": "Seleccionar fuentes de información",
+    "eje": "DIG"
+  },
+  "el-fraude-intelectual": { "titulo": "El fraude intelectual", "eje": "CIT" },
+  "escritura-de-parrafos-de-conclusion": {
+    "titulo": "Escritura de párrafos de conclusión",
+    "eje": "ESC"
+  },
+  "el-cuento": { "titulo": "El cuento", "eje": "LIT" },
+  "base-teorica-de-la-oratoria": { "titulo": "Base teórica de la oratoria", "eje": "ORA" },
+  "seguridad-vial": { "titulo": "Seguridad vial", "eje": "TRA" },
+  "produccion-literaria-en-el-pasado": {
+    "titulo": "Producción literaria en el pasado",
+    "eje": "LIT"
+  },
+  "la-literatura-y-los-pueblos": { "titulo": "La literatura y los pueblos", "eje": "LIT" },
+  "puntos-de-vista": { "titulo": "Puntos de vista", "eje": "LEC" },
+  "preposiciones-y-conjunciones-coordinantes": {
+    "titulo": "Preposiciones y conjunciones coordinantes",
+    "eje": "GRA"
+  },
+  "uso-del-punto-y-coma": { "titulo": "Uso del punto y coma", "eje": "ORT" },
+  "tomar-notas-y-apuntes": { "titulo": "Tomar notas y apuntes", "eje": "ESC" },
+  "citas-textuales": { "titulo": "Citas textuales", "eje": "CIT" },
+  "la-columna-de-opinion": { "titulo": "La columna de opinión", "eje": "TIP" },
+  "el-contexto-en-el-cuento": { "titulo": "El contexto en el cuento", "eje": "LIT" },
+  "bases-teoricas-del-texto": { "titulo": "Bases teóricas del texto", "eje": "TIP" },
+  "insercion-socioemocional": { "titulo": "Inserción socioemocional", "eje": "TRA" },
+  "la-leyenda-de-anachue": { "titulo": "La leyenda de Anachué", "eje": "LIT" },
+  "produccion-literaria-en-el-tiempo": {
+    "titulo": "Producción literaria en el tiempo",
+    "eje": "LIT"
+  },
+  "la-argumentacion-oral": { "titulo": "La argumentación oral", "eje": "ORA" },
+  "oracion-compuesta": { "titulo": "Oración compuesta", "eje": "GRA" },
+  "escritura-de-numeros": { "titulo": "Escritura de números", "eje": "ORT" },
+  "clases-de-parafrasis": { "titulo": "Clases de paráfrasis", "eje": "CIT" },
+  "resumenes-y-esquemas": { "titulo": "Resúmenes y esquemas", "eje": "ESC" },
+  "la-entrevista": { "titulo": "La entrevista", "eje": "TIP" },
+  "la-novela": { "titulo": "La novela", "eje": "LIT" },
+  "la-oratoria-en-mi-entorno": { "titulo": "La oratoria en mi entorno", "eje": "ORA" },
+  "educacion-financiera": { "titulo": "Educación financiera", "eje": "TRA" },
+  "el-guardian-entre-el-centeno": { "titulo": "El guardián entre el centeno", "eje": "LIT" },
+  "el-sociolecto": { "titulo": "El sociolecto", "eje": "SOC" },
+  "oraciones-yuxtapuestas": { "titulo": "Oraciones yuxtapuestas", "eje": "GRA" },
+  "palabras-multiformes": { "titulo": "Palabras multiformes", "eje": "ORT" },
+  "citando-peliculas": { "titulo": "Citando películas", "eje": "CIT" },
+  "el-informe": { "titulo": "El informe", "eje": "TIP" },
+  "el-contexto-en-la-novela": { "titulo": "El contexto en la novela", "eje": "LIT" },
+  "los-sentimientos": { "titulo": "Los sentimientos", "eje": "LEX" },
+  "el-registro": { "titulo": "El registro", "eje": "SOC" },
+  "la-encuesta": { "titulo": "La encuesta", "eje": "TIP" },
+  "tratamiento-ortografico-de-extranjerismos": {
+    "titulo": "Tratamiento ortográfico de extranjerismos",
+    "eje": "ORT"
+  },
+  "buscar-informacion-en-internet": { "titulo": "Buscar información en Internet", "eje": "DIG" },
+  "la-coordinacion": { "titulo": "La coordinación", "eje": "GRA" },
+  "el-parrafo-argumentativo": { "titulo": "El párrafo argumentativo", "eje": "ESC" },
+  "el-contexto-de-la-poesia": { "titulo": "El contexto de la poesía", "eje": "LIT" },
+  "oratoria-lirica": { "titulo": "Oratoria lírica", "eje": "ORA" },
+  "el-ensayo": { "titulo": "El ensayo", "eje": "TIP" },
+  "el-dialecto": { "titulo": "El dialecto", "eje": "SOC" },
+  "exposicion-oral": { "titulo": "Exposición oral", "eje": "ORA" },
+  "ortografia-en-textos-digitalizados": {
+    "titulo": "Ortografía en textos digitalizados",
+    "eje": "ORT"
+  },
+  "la-subordinacion": { "titulo": "La subordinación", "eje": "GRA" },
+  "informacion-en-forma-grafica": { "titulo": "Información en forma gráfica", "eje": "TIP" },
+  "el-ensayo-argumentativo": { "titulo": "El ensayo argumentativo", "eje": "TIP" },
+  "el-texto-dramatico": { "titulo": "El texto dramático", "eje": "LIT" }
+}

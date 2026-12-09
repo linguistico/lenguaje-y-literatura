@@ -1,0 +1,100 @@
+{
+  "la-construccion-sustantiva": { "titulo": "La construcción sustantiva", "eje": "GRA" },
+  "ortografia": { "titulo": "Ortografía", "eje": "ORT" },
+  "verbos-regulares-e-irregulares": { "titulo": "Verbos regulares e irregulares", "eje": "GRA" },
+  "signos-de-puntuacion": { "titulo": "Signos de puntuación", "eje": "ORT" },
+  "abreviaturas-de-palabras": { "titulo": "Abreviaturas de palabras", "eje": "ORT" },
+  "sinonimos-y-antonimos": { "titulo": "Sinónimos y antónimos", "eje": "LEX" },
+  "uso-del-diccionario": { "titulo": "Uso del diccionario", "eje": "LEX" },
+  "dictado": { "titulo": "Dictado", "eje": "ORT" },
+  "lectura-critica": { "titulo": "Lectura crítica", "eje": "LEC" },
+  "literatura-universal": { "titulo": "Literatura Universal", "eje": "LIT" },
+  "la-cultura-digital": { "titulo": "La cultura digital: pensamiento digital", "eje": "DIG" },
+  "hechos-y-opiniones-en-el-discurso": {
+    "titulo": "Hechos y opiniones en el discurso",
+    "eje": "LEC"
+  },
+  "contradicciones-ambiguedades-falacias": {
+    "titulo": "Contradicciones, ambigüedades y falacias",
+    "eje": "LEC"
+  },
+  "planificacion-de-la-escritura-de-un-texto": {
+    "titulo": "Planificación de la escritura de un texto",
+    "eje": "ESC"
+  },
+  "literatura-clasica": { "titulo": "Literatura clásica: autores y obras", "eje": "LIT" },
+  "la-pantomima": { "titulo": "La pantomima", "eje": "ORA" },
+  "base-teorica-de-la-oratoria": { "titulo": "Base teórica de la oratoria", "eje": "ORA" },
+  "seguridad-vial": { "titulo": "Seguridad vial", "eje": "TRA" },
+  "transformacion-de-la-era-digital": {
+    "titulo": "Transformación de la era digital: el blogger",
+    "eje": "DIG"
+  },
+  "puntos-de-vista": { "titulo": "Puntos de vista: la opinión personal", "eje": "LEC" },
+  "contraste-entre-las-fuentes-de-informacion": {
+    "titulo": "Contraste entre las fuentes de información",
+    "eje": "DIG"
+  },
+  "texto-argumentativo": { "titulo": "Texto argumentativo: objetar un argumento", "eje": "TIP" },
+  "genero-epico": { "titulo": "Género épico", "eje": "LIT" },
+  "insercion-socioemocional": { "titulo": "Inserción socioemocional", "eje": "TRA" },
+  "implicaciones-socioculturales-de-la-cultura-digital": {
+    "titulo": "Implicaciones socioculturales de la cultura digital",
+    "eje": "DIG"
+  },
+  "elementos-paralinguisticos": { "titulo": "Elementos paralingüísticos", "eje": "ORA" },
+  "estrategias-cognitivas": { "titulo": "Estrategias cognitivas", "eje": "LEC" },
+  "revision-en-el-proceso-de-la-escritura": {
+    "titulo": "Revisión en el proceso de la escritura",
+    "eje": "ESC"
+  },
+  "genero-lirico": { "titulo": "Género lírico", "eje": "LIT" },
+  "variedades-linguisticas-en-ecuador": {
+    "titulo": "Variedades lingüísticas en Ecuador",
+    "eje": "SOC"
+  },
+  "estilos-discursivos": { "titulo": "Estilos discursivos", "eje": "SOC" },
+  "aspectos-formales-del-texto": {
+    "titulo": "Aspectos formales del texto: gramática en los textos",
+    "eje": "TIP"
+  },
+  "presentacion-de-argumentos": { "titulo": "Presentación de argumentos", "eje": "ORA" },
+  "produccion-de-textos": {
+    "titulo": "Producción de textos: construcción de párrafos",
+    "eje": "ESC"
+  },
+  "educacion-financiera": { "titulo": "Educación financiera", "eje": "TRA" },
+  "la-diglosia-en-ecuador": { "titulo": "La diglosia en Ecuador: causas", "eje": "SOC" },
+  "recursos-del-discurso-oral": {
+    "titulo": "Recursos del discurso oral: lenguaje no verbal",
+    "eje": "ORA"
+  },
+  "utopia-y-distopia": { "titulo": "Utopía y distopía", "eje": "LIT" },
+  "habilidades-cognitivas": { "titulo": "Habilidades cognitivas y metacognitivas", "eje": "LEC" },
+  "honestidad-academica": { "titulo": "Honestidad académica", "eje": "CIT" },
+  "literatura-latinoamericana-del-siglo-xx": {
+    "titulo": "Literatura latinoamericana del siglo XX",
+    "eje": "LIT"
+  },
+  "la-oratoria-como-base-de-la-sociedad-moderna": {
+    "titulo": "La oratoria como base de la sociedad moderna",
+    "eje": "ORA"
+  },
+  "consumidor-digital": { "titulo": "Consumidor digital: humanizar las prácticas", "eje": "DIG" },
+  "niveles-de-interpretacion-del-discurso": {
+    "titulo": "Niveles de interpretación del discurso",
+    "eje": "LEC"
+  },
+  "fuentes-de-informacion-digitales": {
+    "titulo": "Fuentes de información digitales: bibliotecas virtuales",
+    "eje": "DIG"
+  },
+  "valor-expresivo-de-un-texto": {
+    "titulo": "Valor expresivo de un texto: coherencia y cohesión",
+    "eje": "ESC"
+  },
+  "literatura-ecuatoriana-del-siglo-xix": {
+    "titulo": "Literatura ecuatoriana del siglo XIX",
+    "eje": "LIT"
+  }
+}
