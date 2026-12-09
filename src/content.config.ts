@@ -78,4 +78,29 @@ const preguntas = defineCollection({
   }),
 });
 
-export const collections = { temas, fichas, dictados, preguntas };
+const plantillas = defineCollection({
+  loader: file('src/content/plantillas.json'),
+  schema: z.object({
+    nombre: z.string().min(3),
+    descripcion: z.string().min(3),
+    pasos: z.array(z.string().min(3)).min(1),
+    preguntas: z.array(z.string().min(3)).default([]),
+  }),
+});
+
+const rubricas = defineCollection({
+  loader: file('src/content/rubricas.json'),
+  schema: z.object({
+    titulo: z.string().min(3),
+    criterios: z
+      .array(
+        z.object({
+          nombre: z.string().min(3),
+          descriptores: z.array(z.string().min(3)).length(4),
+        }),
+      )
+      .min(1),
+  }),
+});
+
+export const collections = { temas, fichas, dictados, preguntas, plantillas, rubricas };

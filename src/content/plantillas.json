@@ -1,0 +1,57 @@
+{
+  "parrafo-explicativo": {
+    "nombre": "Párrafo explicativo",
+    "descripcion": "Explica una idea con claridad, con ejemplo y cierre.",
+    "pasos": [
+      "Escribe la idea principal en una sola oración.",
+      "Añade una explicación con un ejemplo o dato.",
+      "Cierra con una oración que resuma o conecte con lo siguiente."
+    ],
+    "preguntas": [
+      "¿Cuál es tu idea principal?",
+      "¿Qué ejemplo la demuestra?",
+      "¿Cómo cierras el párrafo?"
+    ]
+  },
+  "texto-argumentativo": {
+    "nombre": "Texto argumentativo",
+    "descripcion": "Defiende una postura con razones y ejemplos.",
+    "pasos": [
+      "Presenta el tema y tu postura (tesis).",
+      "Da dos o tres argumentos, cada uno con un ejemplo.",
+      "Reconoce una objeción posible y respóndela.",
+      "Cierra reafirmando tu postura."
+    ],
+    "preguntas": [
+      "¿Cuál es tu tesis?",
+      "¿Qué razones la apoyan?",
+      "¿Qué diría quien no está de acuerdo y cómo le respondes?"
+    ]
+  },
+  "resena": {
+    "nombre": "Reseña",
+    "descripcion": "Describe y opina sobre una obra, película o libro.",
+    "pasos": [
+      "Presenta la obra (título, autor, género).",
+      "Resume sin contar el final.",
+      "Opina con razones sobre lo que funcionó y lo que no.",
+      "Recomienda (o no) a un público concreto."
+    ],
+    "preguntas": [
+      "¿De qué obra hablas y quién la hizo?",
+      "¿Qué te pareció y por qué?",
+      "¿A quién se la recomendarías?"
+    ]
+  },
+  "noticia": {
+    "nombre": "Noticia",
+    "descripcion": "Informa sobre un hecho de forma ordenada y objetiva.",
+    "pasos": [
+      "Escribe un titular breve y atractivo.",
+      "Responde qué, quién, cuándo, dónde y por qué (entradilla).",
+      "Desarrolla los detalles del hecho.",
+      "Cierra con contexto o declaraciones."
+    ],
+    "preguntas": ["¿Qué ocurrió y a quién?", "¿Cuándo y dónde?", "¿Por qué es importante?"]
+  }
+}

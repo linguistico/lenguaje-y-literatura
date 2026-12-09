@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PanelProgreso from '@/components/PanelProgreso.tsx';
+---
+
+<BaseLayout
+  titulo="Mi progreso"
+  descripcion="Consulta tu avance, tus errores por repasar y exporta o importa tus datos."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Tu panel
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">Mi progreso</h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Sin cuentas ni servidores: este panel vive solo en tu dispositivo.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <PanelProgreso client:load />
+  </div>
+</BaseLayout>

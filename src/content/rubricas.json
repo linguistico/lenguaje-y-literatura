@@ -1,0 +1,84 @@
+{
+  "parrafo-explicativo": {
+    "titulo": "Rúbrica: párrafo explicativo",
+    "criterios": [
+      {
+        "nombre": "Idea principal clara",
+        "descriptores": [
+          "No se identifica la idea principal.",
+          "La idea aparece, pero de forma confusa.",
+          "La idea es clara y está al inicio.",
+          "La idea es clara, precisa y atrapa al lector."
+        ]
+      },
+      {
+        "nombre": "Información de apoyo",
+        "descriptores": [
+          "No hay datos ni ejemplos.",
+          "Usa un apoyo poco relacionado.",
+          "Incluye al menos un ejemplo pertinente.",
+          "Incluye varios apoyos bien conectados con la idea."
+        ]
+      },
+      {
+        "nombre": "Coherencia y cohesión",
+        "descriptores": [
+          "Las oraciones están desordenadas.",
+          "Se entiende, pero hay saltos.",
+          "El texto fluye con conectores adecuados.",
+          "El texto enlaza con precisión y variedad."
+        ]
+      },
+      {
+        "nombre": "Ortografía y puntuación",
+        "descriptores": [
+          "Muchos errores que dificultan la lectura.",
+          "Varios errores, aunque se entiende.",
+          "Algunos errores menores.",
+          "Sin errores significativos."
+        ]
+      }
+    ]
+  },
+  "texto-argumentativo": {
+    "titulo": "Rúbrica: texto argumentativo",
+    "criterios": [
+      {
+        "nombre": "Tesis (postura)",
+        "descriptores": [
+          "No hay postura clara.",
+          "Se insinúa la postura.",
+          "La postura es clara.",
+          "La postura es clara y está bien delimitada."
+        ]
+      },
+      {
+        "nombre": "Argumentos y evidencias",
+        "descriptores": [
+          "No presenta argumentos.",
+          "Presenta una opinión sin respaldo.",
+          "Aporta argumentos con ejemplos.",
+          "Argumenta con datos, ejemplos y contraargumentos."
+        ]
+      },
+      {
+        "nombre": "Estructura",
+        "descriptores": [
+          "Sin inicio, desarrollo ni cierre.",
+          "Falta alguna parte clara.",
+          "Tiene introducción, desarrollo y conclusión.",
+          "La estructura es sólida y guía al lector."
+        ]
+      },
+      {
+        "nombre": "Uso de fuentes",
+        "descriptores": [
+          "No cita fuentes.",
+          "Menciona fuentes sin dar crédito.",
+          "Cita correctamente alguna fuente.",
+          "Cita y parafrasea fuentes con honestidad académica."
+        ]
+      }
+    ]
+  }
+}

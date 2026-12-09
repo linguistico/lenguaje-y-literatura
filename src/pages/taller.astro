@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import TallerEscritura from '@/components/TallerEscritura.tsx';
+
+const plantillas = (await getCollection('plantillas')).map((p) => ({
+  id: p.id,
+  nombre: p.data.nombre,
+  descripcion: p.data.descripcion,
+  pasos: p.data.pasos,
+  preguntas: p.data.preguntas,
+}));
+
+const rubricas = (await getCollection('rubricas')).map((r) => ({
+  id: r.id,
+  titulo: r.data.titulo,
+  criterios: r.data.criterios,
+}));
+---
+
+<BaseLayout
+  titulo="Taller de escritura"
+  descripcion="Planifica, redacta y revisa tus textos con plantillas y rúbricas de autoevaluación."
+>
+  <header class="max-w-2xl">
+    <p class="text-sm font-semibold tracking-wide text-coral-600 uppercase dark:text-coral-400">
+      Escritura
+    </p>
+    <h1 class="mt-1 font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">
+      Taller de escritura
+    </h1>
+    <p class="mt-2 text-ink-600 dark:text-ink-200">
+      Elige un tipo de texto, sigue los pasos, escribe tu borrador y evalúalo con una rúbrica. Todo
+      se guarda en tu dispositivo; puedes imprimirlo para entregarlo.
+    </p>
+  </header>
+
+  <div class="mt-8">
+    <TallerEscritura client:load plantillas={plantillas} rubricas={rubricas} />
+  </div>
+</BaseLayout>
