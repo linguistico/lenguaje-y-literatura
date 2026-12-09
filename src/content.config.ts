@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'zod';
 import { actividadSchema } from './lib/schemas.ts';
 import { CURSO_IDS, EJE_IDS } from './lib/taxonomy.ts';
@@ -41,4 +41,16 @@ const temas = defineCollection({
   }),
 });
 
-export const collections = { temas };
+const fichas = defineCollection({
+  loader: file('src/content/fichas.json'),
+  schema: z.object({
+    titulo: z.string().min(3),
+    eje: z.enum(EJE_IDS),
+    dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]).default(2),
+    tiempoMin: z.number().int().positive().default(15),
+    prerrequisitos: z.array(z.string()).default([]),
+    estadoRevision: z.enum(['borrador', 'ia-pendiente', 'revisado-docente']).default('borrador'),
+  }),
+});
+
+export const collections = { temas, fichas };

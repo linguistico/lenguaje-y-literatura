@@ -1,28 +1,38 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import BuscadorTemas from '@/components/BuscadorTemas.tsx';
+import MapaTemas from '@/components/MapaTemas.tsx';
 import { cursos, getEje } from '@/lib/content';
-import type { Curso } from '@/lib/schemas';
 
 export function getStaticPaths() {
   return cursos.map((curso) => ({ params: { curso: curso.id }, props: { curso } }));
 }
 
-const { curso } = Astro.props as { curso: Curso };
+const { curso } = Astro.props;
 
-const temas = (
-  await getCollection('temas', ({ data }) => data.publicado && data.curso === curso.id)
-).sort((a, b) => a.data.titulo.localeCompare(b.data.titulo, 'es'));
+const fichas = (await getCollection('fichas')).filter((ficha) =>
+  ficha.id.startsWith(`${curso.id}/`),
+);
+const publicados = new Set(
+  (await getCollection('temas', ({ data }) => data.publicado)).map((tema) => tema.id),
+);
 
-const items = temas.map((tema) => ({
-  titulo: tema.data.titulo,
-  url: `/curso/${tema.data.curso}/${tema.id.split('/').pop()}/`,
-  eje: tema.data.eje,
-  ejeNombre: getEje(tema.data.eje)?.nombre ?? tema.data.eje,
-  dificultad: tema.data.dificultad,
-  tiempoMin: tema.data.tiempoMin,
-}));
+const items = fichas.map((ficha) => {
+  const slug = ficha.id.split('/')[1] ?? ficha.id;
+  return {
+    id: ficha.id,
+    titulo: ficha.data.titulo,
+    url: `/curso/${curso.id}/${slug}/`,
+    eje: ficha.data.eje,
+    ejeNombre: getEje(ficha.data.eje)?.nombre ?? ficha.data.eje,
+    dificultad: ficha.data.dificultad,
+    tiempoMin: ficha.data.tiempoMin,
+    disponible: publicados.has(ficha.id),
+  };
+});
+
+const disponibles = items.filter((item) => item.disponible).length;
+const ejesDistintos = new Set(items.map((item) => item.eje)).size;
 ---
 
 <BaseLayout titulo={curso.nombre}>
@@ -35,17 +45,34 @@ const items = temas.map((tema) => ({
   </nav>
 
   <header class="mt-4">
-    <h1 class="font-serif text-3xl font-bold text-jade-800 dark:text-jade-300">{curso.nombre}</h1>
+    <h1 class="font-serif text-3xl font-bold text-jade-800 sm:text-4xl dark:text-jade-300">
+      {curso.nombre}
+    </h1>
     <p class="mt-2 max-w-2xl text-ink-600 dark:text-ink-200">{curso.descripcion}</p>
+
+    <dl class="mt-5 grid max-w-lg grid-cols-3 gap-3 text-center">
+      <div class="rounded-xl bg-jade-50 px-3 py-3 dark:bg-ink-800">
+        <dt class="text-xs text-ink-500 dark:text-ink-300">Temas</dt>
+        <dd class="font-serif text-2xl font-bold text-jade-800 dark:text-jade-300">
+          {items.length}
+        </dd>
+      </div>
+      <div class="rounded-xl bg-arena-100 px-3 py-3 dark:bg-ink-800">
+        <dt class="text-xs text-ink-500 dark:text-ink-300">Ejes</dt>
+        <dd class="font-serif text-2xl font-bold text-arena-900 dark:text-arena-200">
+          {ejesDistintos}
+        </dd>
+      </div>
+      <div class="rounded-xl bg-coral-50 px-3 py-3 dark:bg-ink-800">
+        <dt class="text-xs text-ink-500 dark:text-ink-300">Disponibles</dt>
+        <dd class="font-serif text-2xl font-bold text-coral-700 dark:text-coral-300">
+          {disponibles}
+        </dd>
+      </div>
+    </dl>
   </header>
 
   <section class="mt-8">
-    {items.length > 0 ? (
-      <BuscadorTemas client:load items={items} />
-    ) : (
-      <p class="rounded-2xl border border-dashed border-ink-200 bg-white/60 p-6 text-ink-600 dark:border-ink-700 dark:bg-ink-800/60 dark:text-ink-200">
-        El mapa completo de temas de este curso se construye en la Fase 3.
-      </p>
-    )}
+    <MapaTemas client:load fichas={items} />
   </section>
 </BaseLayout>
