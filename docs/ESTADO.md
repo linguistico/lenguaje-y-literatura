@@ -40,9 +40,9 @@ institucional.
 
 ## Pendientes y deuda técnica
 
-- **Contenido:** **9.º EGB completo (68/68)** y **10.º EGB completo (67/67)**. Faltan los temas de
-  1.º, 2.º y 3.º BGU (sus fichas ya están listas en el mapa). Todo contenido nuevo nace como
-  `ia-pendiente` hasta la revisión del docente.
+- **Contenido:** **9.º EGB (68/68)**, **10.º EGB (67/67)** y **1.º BGU (47/47)** completos. Faltan
+  los temas de 2.º y 3.º BGU (sus fichas ya están listas en el mapa). Todo contenido nuevo nace
+  como `ia-pendiente` hasta la revisión del docente.
 - **3.º BGU:** incluye el módulo **Práctica para el examen de ingreso a la universidad**
   (`/examen-universidad`), con 100 preguntas tipo examen complexivo.
 - **Obras por verificar (9.º y 10.º):** «El espejo de Matsuyama», «El Club Limonada», «El Hombre de
