@@ -101,7 +101,7 @@ Estado: **PENDIENTE DE APROBACIÓN DEL DOCENTE** antes de escribir código de pr
 
 - 9.º: _El espejo de Matsuyama_, _Urashima, el pescador_, _El Club Limonada_, _El Hombre de Plata_, _El médico a palos_, _Date la buena vida_.
 - 10.º: _Popol Vuh_, _La leyenda de Anachué_, _El guardián entre el centeno_ (Salinger, protegido).
-- 3.º BGU: _Carta a García_ (Hubbard), _La entendida_ (obra a identificar).
+- 3.º BGU: _Carta a García_ (Hubbard), «La Entundada» (leyenda de tradición oral ecuatoriana).
 - 2.º BGU: _El realismo mágico de Gabriel García Márquez_ (protegido).
 
 ## 6. Stack y arquitectura propuesta (a confirmar)

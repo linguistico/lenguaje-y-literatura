@@ -49,8 +49,9 @@ institucional.
 - **Obras por verificar (9.º y 10.º):** «El espejo de Matsuyama», «El Club Limonada», «El Hombre de
   Plata», «Date la buena vida», «Cantos tradicionales», «La leyenda de Anachué» y «Palabras
   multiformes» tienen ficha o alcance pendiente de completar con el docente.
-- **«La entendida» (3.º BGU):** el PCA no identifica autoría ni edición. El tema trabaja el método de
-  análisis literario con el fragmento que asigne el docente; completar la ficha cuando se confirme.
+- **«La Entundada» (3.º BGU):** es una leyenda de tradición oral, sin autor único ni edición
+  canónica. El tema analiza sus versiones y su función cultural; el docente puede fijar la versión de
+  lectura.
 - **Temas por aclarar:** ver `docs/fase-0/ARTEFACTOS-FASE-0.md` (sección de dudas).
 - **Obras y derechos:** confirmar títulos y ediciones antes de publicar lecturas.
 - **Literatura Universal en 3.º BGU:** incluida por decisión del docente (no está en el PCA).
