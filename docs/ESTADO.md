@@ -46,9 +46,11 @@ institucional.
   revisión del docente.
 - **3.º BGU:** incluye el módulo **Práctica para el examen de ingreso a la universidad**
   (`/examen-universidad`), con 100 preguntas tipo examen complexivo.
-- **Obras por verificar (9.º y 10.º):** «El espejo de Matsuyama», «El Club Limonada», «El Hombre de
-  Plata», «Date la buena vida», «Cantos tradicionales», «La leyenda de Anachué» y «Palabras
-  multiformes» tienen ficha o alcance pendiente de completar con el docente.
+- **Contenidos y lecturas del libro Santillana (9.º y 10.º):** «El espejo de Matsuyama», «El Club
+  Limonada», «El Hombre de Plata», «Date la buena vida», «Cantos tradicionales», «La leyenda de
+  Anachué» y «Palabras multiformes» forman parte del **plan de estudio del libro de texto**. Los
+  temas trabajan esas lecturas y remiten a la edición del libro; no se reproducen textos completos
+  por derechos de autor.
 - **«La Entundada» (3.º BGU):** es una leyenda de tradición oral, sin autor único ni edición
   canónica. El tema analiza sus versiones y su función cultural; el docente puede fijar la versión de
   lectura.

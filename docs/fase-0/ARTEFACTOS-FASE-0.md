@@ -279,8 +279,11 @@ de Privacidad). Sin cuentas, sin rastreo, sin publicidad.
   "El mito" vs. "El mito: contexto histórico"; "Variación lingüística" vs. "Variación geográfica"
   vs. "Variaciones individuales de la lengua".
 - **Obras y derechos:** _El espejo de Matsuyama, Urashima el pescador, El Club Limonada,
-  El Hombre de Plata, El médico a palos, Date la buena vida_.
-- **"Cantos tradicionales":** definir alcance.
+  El Hombre de Plata, El médico a palos, Date la buena vida_. **Resuelto:** son lecturas del plan de
+  estudio del libro Santillana; se trabaja con la edición del libro y no se reproducen textos
+  completos.
+- **"Cantos tradicionales":** definir alcance. **Resuelto:** aparece en el plan de estudio del libro
+  Santillana; se trabaja como conjunto de composiciones de tradición oral.
 - **"Argumentar una opinión":** confirmar si es oral (ORA) o escrita (ESC).
 
 ---
