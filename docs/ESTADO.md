@@ -1,6 +1,7 @@
 # Estado del proyecto LetraLab
 
-> Actualizado al cierre de la Fase 12. Contenido de los temas: **pendiente de revisión del docente**.
+> Actualizado al completar el contenido de los cinco cursos. Contenido de los temas: **pendiente de
+> revisión del docente**.
 
 ## Resumen
 
@@ -40,14 +41,16 @@ institucional.
 
 ## Pendientes y deuda técnica
 
-- **Contenido:** **9.º EGB (68/68)**, **10.º EGB (67/67)**, **1.º BGU (47/47)** y **2.º BGU
-  (57/57)** completos. Faltan los temas de 3.º BGU (sus fichas ya están listas en el mapa). Todo
-  contenido nuevo nace como `ia-pendiente` hasta la revisión del docente.
+- **Contenido:** **9.º EGB (68/68)**, **10.º EGB (67/67)**, **1.º BGU (47/47)**, **2.º BGU
+  (57/57)** y **3.º BGU (47/47)** completos. Todo contenido nuevo nace como `ia-pendiente` hasta la
+  revisión del docente.
 - **3.º BGU:** incluye el módulo **Práctica para el examen de ingreso a la universidad**
   (`/examen-universidad`), con 100 preguntas tipo examen complexivo.
 - **Obras por verificar (9.º y 10.º):** «El espejo de Matsuyama», «El Club Limonada», «El Hombre de
   Plata», «Date la buena vida», «Cantos tradicionales», «La leyenda de Anachué» y «Palabras
   multiformes» tienen ficha o alcance pendiente de completar con el docente.
+- **«La entendida» (3.º BGU):** el PCA no identifica autoría ni edición. El tema trabaja el método de
+  análisis literario con el fragmento que asigne el docente; completar la ficha cuando se confirme.
 - **Temas por aclarar:** ver `docs/fase-0/ARTEFACTOS-FASE-0.md` (sección de dudas).
 - **Obras y derechos:** confirmar títulos y ediciones antes de publicar lecturas.
 - **Literatura Universal en 3.º BGU:** incluida por decisión del docente (no está en el PCA).
